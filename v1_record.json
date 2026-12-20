@@ -1,0 +1,104 @@
+{
+  "version": "v1",
+  "status": "frozen",
+  "formation_date": "2026-12-16",
+  "note": "v1 Top 10 as frozen on 16 Dec 2026. The selection process is not reproducible from this repository and was never validated. Entry prices are NSE closing prices on 16 Dec 2026 (sec_bhavdata_full), which could not have been traded on the signal. Kept for the record only; not investment advice.",
+  "nifty100_tri_at_formation": 36827.43,
+  "sources": [
+    "NSE sec_bhavdata_full_16122026.csv (entry prices)",
+    "NSE Indices ind_nifty100list.csv (names, sectors, ISINs)",
+    "NSE Indices Nifty 100 TRI"
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd.",
+      "sector": "Information Technology",
+      "isin": "INE669C01036",
+      "entry_date": "2026-12-16",
+      "entry_price": 945.0
+    },
+    {
+      "rank": 2,
+      "symbol": "TVSMOTOR",
+      "name": "TVS Motor Company Ltd.",
+      "sector": "Automobile and Auto Components",
+      "isin": "INE494B01023",
+      "entry_date": "2026-12-16",
+      "entry_price": 4340.0
+    },
+    {
+      "rank": 3,
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "sector": "Financial Services",
+      "isin": "INE237A01036",
+      "entry_date": "2026-12-16",
+      "entry_price": 517.0
+    },
+    {
+      "rank": 4,
+      "symbol": "PNB",
+      "name": "Punjab National Bank",
+      "sector": "Financial Services",
+      "isin": "INE160A01022",
+      "entry_date": "2026-12-16",
+      "entry_price": 143.1
+    },
+    {
+      "rank": 5,
+      "symbol": "UNIONBANK",
+      "name": "Union Bank of India",
+      "sector": "Financial Services",
+      "isin": "INE692A01016",
+      "entry_date": "2026-12-16",
+      "entry_price": 195.65
+    },
+    {
+      "rank": 6,
+      "symbol": "TITAN",
+      "name": "Titan Company Ltd.",
+      "sector": "Consumer Durables",
+      "isin": "INE280A01028",
+      "entry_date": "2026-12-16",
+      "entry_price": 4734.0
+    },
+    {
+      "rank": 7,
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel Ltd.",
+      "sector": "Metals & Mining",
+      "isin": "INE019A01038",
+      "entry_date": "2026-12-16",
+      "entry_price": 1312.5
+    },
+    {
+      "rank": 8,
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Ltd.",
+      "sector": "Capital Goods",
+      "isin": "INE066F01020",
+      "entry_date": "2026-12-16",
+      "entry_price": 5485.0
+    },
+    {
+      "rank": 9,
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors Ltd.",
+      "sector": "Automobile and Auto Components",
+      "isin": "INE066A01021",
+      "entry_date": "2026-12-16",
+      "entry_price": 8430.0
+    },
+    {
+      "rank": 10,
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement Ltd.",
+      "sector": "Construction Materials",
+      "isin": "INE481G01011",
+      "entry_date": "2026-12-16",
+      "entry_price": 11990.0
+    }
+  ]
+}
