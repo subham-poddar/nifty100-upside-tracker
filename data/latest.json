@@ -1,0 +1,4714 @@
+{
+ "schema": 1,
+ "model_version": "v2-alpha",
+ "label": "Unvalidated v2-alpha",
+ "candidate": "BLEND_50_50",
+ "generated_at_utc": "2026-12-26T14:27:40Z",
+ "latest_session": "2026-12-24",
+ "expected_session": "2026-12-24",
+ "behind": false,
+ "first_session": "2025-12-01",
+ "sessions": 265,
+ "universe_date": "2026-12-24",
+ "eligible_count": 98,
+ "universe_count": 100,
+ "next_signal_date": "2026-12-31",
+ "formation_today": false,
+ "preview": {
+  "date": "2026-12-24",
+  "top": [
+   "APOLLOHOSP",
+   "ICICIBANK",
+   "TORNTPHARM",
+   "KOTAKBANK",
+   "BHARTIARTL",
+   "DIVISLAB",
+   "ZYDUSLIFE",
+   "BAJAJ-AUTO",
+   "TITAN",
+   "ULTRACEMCO"
+  ]
+ },
+ "formations": [
+  {
+   "id": "F-2026-12-21",
+   "signal_date": "2026-12-18",
+   "entry_date": "2026-12-21",
+   "exit_date": null,
+   "status": "open",
+   "sessions_held": 4,
+   "path": [
+    [
+     "2026-12-21",
+     -0.0068766,
+     -0.009421829545,
+     -0.009559,
+     "close"
+    ],
+    [
+     "2026-12-22",
+     -0.0062843,
+     -0.01660305682,
+     -0.015425,
+     "close"
+    ],
+    [
+     "2026-12-23",
+     -0.005662,
+     -0.01267369318,
+     -0.01134,
+     "close"
+    ],
+    [
+     "2026-12-24",
+     -0.0129971,
+     -0.02214709195,
+     -0.02107,
+     "close"
+    ]
+   ],
+   "late": false,
+   "picks": [
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 9630.0,
+     "highest": -0.001921,
+     "lowest": -0.017913,
+     "delay_effect": 0.000208,
+     "last_close": 9457.5,
+     "last_date": "2026-12-24",
+     "return": -0.017913,
+     "rank": 1,
+     "symbol": "APOLLOHOSP",
+     "entity_id": "INE437A01024",
+     "score": 0.9278350515,
+     "signal_close": 9628.0,
+     "added_on": "2026-12-21",
+     "added_price_actual": 9630.0,
+     "added_price": 9630.0,
+     "price_now": 9457.5,
+     "change_since_added": -172.5,
+     "return_since_added": -0.017913,
+     "highest_since_added": -0.001921,
+     "lowest_since_added": -0.017913,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 1641.1,
+     "highest": -0.005484,
+     "lowest": -0.012857,
+     "delay_effect": 0.002933,
+     "last_close": 1630.0,
+     "last_date": "2026-12-24",
+     "return": -0.006764,
+     "rank": 2,
+     "symbol": "ICICIBANK",
+     "entity_id": "INE090A01021",
+     "score": 0.9278350515,
+     "signal_close": 1636.3,
+     "added_on": "2026-12-21",
+     "added_price_actual": 1641.1,
+     "added_price": 1641.1,
+     "price_now": 1630.0,
+     "change_since_added": -11.1,
+     "return_since_added": -0.006764,
+     "highest_since_added": -0.005484,
+     "lowest_since_added": -0.012857,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 521.2,
+     "highest": 0.001535,
+     "lowest": -0.021489,
+     "delay_effect": 0.000672,
+     "last_close": 510.0,
+     "last_date": "2026-12-24",
+     "return": -0.021489,
+     "rank": 3,
+     "symbol": "KOTAKBANK",
+     "entity_id": "INE237A01028",
+     "score": 0.912371134,
+     "signal_close": 520.85,
+     "added_on": "2026-12-21",
+     "added_price_actual": 521.2,
+     "added_price": 521.2,
+     "price_now": 510.0,
+     "change_since_added": -11.2,
+     "return_since_added": -0.021489,
+     "highest_since_added": 0.001535,
+     "lowest_since_added": -0.021489,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 5285.0,
+     "highest": -0.026963,
+     "lowest": -0.034059,
+     "delay_effect": 0.003989,
+     "last_close": 5115.0,
+     "last_date": "2026-12-24",
+     "return": -0.032167,
+     "rank": 4,
+     "symbol": "TORNTPHARM",
+     "entity_id": "INE685A01028",
+     "score": 0.8865979381,
+     "signal_close": 5264.0,
+     "added_on": "2026-12-21",
+     "added_price_actual": 5285.0,
+     "added_price": 5285.0,
+     "price_now": 5115.0,
+     "change_since_added": -170.0,
+     "return_since_added": -0.032167,
+     "highest_since_added": -0.026963,
+     "lowest_since_added": -0.034059,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 2006.0,
+     "highest": 0.005434,
+     "lowest": -0.032901,
+     "delay_effect": 0.001798,
+     "last_close": 1940.0,
+     "last_date": "2026-12-24",
+     "return": -0.032901,
+     "rank": 5,
+     "symbol": "BHARTIARTL",
+     "entity_id": "INE397D01024",
+     "score": 0.8479381443,
+     "signal_close": 2002.4,
+     "added_on": "2026-12-21",
+     "added_price_actual": 2006.0,
+     "added_price": 2006.0,
+     "price_now": 1940.0,
+     "change_since_added": -66.0,
+     "return_since_added": -0.032901,
+     "highest_since_added": 0.005434,
+     "lowest_since_added": -0.032901,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 12750.0,
+     "highest": 0.014039,
+     "lowest": -0.011765,
+     "delay_effect": 0.007507,
+     "last_close": 12929.0,
+     "last_date": "2026-12-24",
+     "return": 0.014039,
+     "rank": 6,
+     "symbol": "DIVISLAB",
+     "entity_id": "INE361B01024",
+     "score": 0.8298969072,
+     "signal_close": 12655.0,
+     "added_on": "2026-12-21",
+     "added_price_actual": 12750.0,
+     "added_price": 12750.0,
+     "price_now": 12929.0,
+     "change_since_added": 179.0,
+     "return_since_added": 0.014039,
+     "highest_since_added": 0.014039,
+     "lowest_since_added": -0.011765,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 1345.0,
+     "highest": -0.008327,
+     "lowest": -0.025874,
+     "delay_effect": 0.004256,
+     "last_close": 1310.2,
+     "last_date": "2026-12-24",
+     "return": -0.025874,
+     "rank": 7,
+     "symbol": "ZYDUSLIFE",
+     "entity_id": "INE010B01027",
+     "score": 0.8221649485,
+     "signal_close": 1339.3,
+     "added_on": "2026-12-21",
+     "added_price_actual": 1345.0,
+     "added_price": 1345.0,
+     "price_now": 1310.2,
+     "change_since_added": -34.8,
+     "return_since_added": -0.025874,
+     "highest_since_added": -0.008327,
+     "lowest_since_added": -0.025874,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 4662.6,
+     "highest": 0.03912,
+     "lowest": 0.017029,
+     "delay_effect": 0.0,
+     "last_close": 4776.0,
+     "last_date": "2026-12-24",
+     "return": 0.024321,
+     "rank": 8,
+     "symbol": "TITAN",
+     "entity_id": "INE280A01028",
+     "score": 0.8118556701,
+     "signal_close": 4662.6,
+     "added_on": "2026-12-21",
+     "added_price_actual": 4662.6,
+     "added_price": 4662.6,
+     "price_now": 4776.0,
+     "change_since_added": 113.4,
+     "return_since_added": 0.024321,
+     "highest_since_added": 0.03912,
+     "lowest_since_added": 0.017029,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 1106.0,
+     "highest": -0.012658,
+     "lowest": -0.020796,
+     "delay_effect": -0.005396,
+     "last_close": 1092.0,
+     "last_date": "2026-12-24",
+     "return": -0.012658,
+     "rank": 9,
+     "symbol": "SBIN",
+     "entity_id": "INE062A01020",
+     "score": 0.8041237113,
+     "signal_close": 1112.0,
+     "added_on": "2026-12-21",
+     "added_price_actual": 1106.0,
+     "added_price": 1106.0,
+     "price_now": 1092.0,
+     "change_since_added": -14.0,
+     "return_since_added": -0.012658,
+     "highest_since_added": -0.012658,
+     "lowest_since_added": -0.020796,
+     "status_since_added": "ok"
+    },
+    {
+     "status": "ok",
+     "hold": null,
+     "entry_open": 2170.8,
+     "highest": -0.004975,
+     "lowest": -0.018565,
+     "delay_effect": 0.0,
+     "last_close": 2130.5,
+     "last_date": "2026-12-24",
+     "return": -0.018565,
+     "rank": 10,
+     "symbol": "SUNPHARMA",
+     "entity_id": "INE044A01036",
+     "score": 0.8041237113,
+     "signal_close": 2170.8,
+     "added_on": "2026-12-21",
+     "added_price_actual": 2170.8,
+     "added_price": 2170.8,
+     "price_now": 2130.5,
+     "change_since_added": -40.3,
+     "return_since_added": -0.018565,
+     "highest_since_added": -0.004975,
+     "lowest_since_added": -0.018565,
+     "status_since_added": "ok"
+    }
+   ],
+   "picks_counted": 10,
+   "picks_up": 2,
+   "top10_return": -0.012997,
+   "control_return": -0.022147,
+   "control_counted": 87,
+   "control_size": 88,
+   "control_up_share": 0.0805,
+   "ew_index_return": -0.02107,
+   "nifty100_return": -0.018209,
+   "delay_effect": 0.001597
+  }
+ ],
+ "record": {
+  "since": "2026-12-21",
+  "formations": 1,
+  "top10": -0.012997,
+  "control": -0.022147,
+  "ew_index": -0.02107,
+  "quarters_closed": 0,
+  "quarters_top10_ahead": 0
+ },
+ "stints": {
+  "INE437A01024": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 9630.0,
+    "added_price": 9630.0,
+    "price_now": 9457.5,
+    "change_since_added": -172.5,
+    "return_since_added": -0.017913,
+    "highest_since_added": -0.001921,
+    "lowest_since_added": -0.017913,
+    "status_since_added": "ok",
+    "symbol": "APOLLOHOSP",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE090A01021": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 1641.1,
+    "added_price": 1641.1,
+    "price_now": 1630.0,
+    "change_since_added": -11.1,
+    "return_since_added": -0.006764,
+    "highest_since_added": -0.005484,
+    "lowest_since_added": -0.012857,
+    "status_since_added": "ok",
+    "symbol": "ICICIBANK",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE237A01028": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 521.2,
+    "added_price": 521.2,
+    "price_now": 510.0,
+    "change_since_added": -11.2,
+    "return_since_added": -0.021489,
+    "highest_since_added": 0.001535,
+    "lowest_since_added": -0.021489,
+    "status_since_added": "ok",
+    "symbol": "KOTAKBANK",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE685A01028": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 5285.0,
+    "added_price": 5285.0,
+    "price_now": 5115.0,
+    "change_since_added": -170.0,
+    "return_since_added": -0.032167,
+    "highest_since_added": -0.026963,
+    "lowest_since_added": -0.034059,
+    "status_since_added": "ok",
+    "symbol": "TORNTPHARM",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE397D01024": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 2006.0,
+    "added_price": 2006.0,
+    "price_now": 1940.0,
+    "change_since_added": -66.0,
+    "return_since_added": -0.032901,
+    "highest_since_added": 0.005434,
+    "lowest_since_added": -0.032901,
+    "status_since_added": "ok",
+    "symbol": "BHARTIARTL",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE361B01024": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 12750.0,
+    "added_price": 12750.0,
+    "price_now": 12929.0,
+    "change_since_added": 179.0,
+    "return_since_added": 0.014039,
+    "highest_since_added": 0.014039,
+    "lowest_since_added": -0.011765,
+    "status_since_added": "ok",
+    "symbol": "DIVISLAB",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE010B01027": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 1345.0,
+    "added_price": 1345.0,
+    "price_now": 1310.2,
+    "change_since_added": -34.8,
+    "return_since_added": -0.025874,
+    "highest_since_added": -0.008327,
+    "lowest_since_added": -0.025874,
+    "status_since_added": "ok",
+    "symbol": "ZYDUSLIFE",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE280A01028": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 4662.6,
+    "added_price": 4662.6,
+    "price_now": 4776.0,
+    "change_since_added": 113.4,
+    "return_since_added": 0.024321,
+    "highest_since_added": 0.03912,
+    "lowest_since_added": 0.017029,
+    "status_since_added": "ok",
+    "symbol": "TITAN",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE062A01020": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 1106.0,
+    "added_price": 1106.0,
+    "price_now": 1092.0,
+    "change_since_added": -14.0,
+    "return_since_added": -0.012658,
+    "highest_since_added": -0.012658,
+    "lowest_since_added": -0.020796,
+    "status_since_added": "ok",
+    "symbol": "SBIN",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ],
+  "INE044A01036": [
+   {
+    "added_on": "2026-12-21",
+    "added_price_actual": 2170.8,
+    "added_price": 2170.8,
+    "price_now": 2130.5,
+    "change_since_added": -40.3,
+    "return_since_added": -0.018565,
+    "highest_since_added": -0.004975,
+    "lowest_since_added": -0.018565,
+    "status_since_added": "ok",
+    "symbol": "SUNPHARMA",
+    "periods": 1,
+    "held": true,
+    "exit_date": null
+   }
+  ]
+ },
+ "market": {
+  "nifty100": {
+   "name": "Nifty 100",
+   "close": 26117.85,
+   "pe": 19.93,
+   "pb": 3.16,
+   "dy": 1.35,
+   "tri": 36270.68,
+   "returns": {
+    "1D": -0.009477,
+    "1W": -0.015047,
+    "1M": -0.020031,
+    "3M": 0.061173,
+    "6M": 0.04155,
+    "12M": -0.008534
+   },
+   "tri_returns": {
+    "1D": -0.009477,
+    "1W": -0.015046,
+    "1M": -0.020029,
+    "3M": 0.062068,
+    "6M": 0.046007,
+    "12M": 0.001373
+   }
+  },
+  "ew": {
+   "name": "Nifty100 Equal Weight",
+   "close": 34490.35,
+   "pe": 19.06,
+   "pb": 3.26,
+   "dy": 1.44,
+   "tri": 49631.56,
+   "returns": {
+    "1D": -0.009841,
+    "1W": -0.015976,
+    "1M": -0.020646,
+    "3M": 0.00978,
+    "6M": 0.004905,
+    "12M": 0.034817
+   },
+   "tri_returns": {
+    "1D": -0.009841,
+    "1W": -0.015975,
+    "1M": -0.020646,
+    "3M": 0.011058,
+    "6M": 0.009743,
+    "12M": 0.044451
+   }
+  },
+  "india_vix": 12.66
+ },
+ "sectors": [
+  {
+   "group": "Automobile and Auto Components",
+   "index": "Nifty Auto",
+   "index_is_fallback": false,
+   "index_close": 27921.15,
+   "pe": 30.48,
+   "pb": 4.36,
+   "dy": 1.05,
+   "index_returns": {
+    "1M": -0.031239,
+    "3M": 0.028117,
+    "12M": 0.015712
+   },
+   "members": [
+    "BAJAJ-AUTO",
+    "TVSMOTOR",
+    "EICHERMOT",
+    "M&M",
+    "MARUTI",
+    "MOTHERSON",
+    "HYUNDAI",
+    "TMPV",
+    "BOSCHLTD"
+   ],
+   "in_preview_top10": 1,
+   "eligible": 8
+  },
+  {
+   "group": "Capital Goods",
+   "index": "Nifty Capital Goods",
+   "index_is_fallback": false,
+   "index_close": 15599.01,
+   "pe": 40.46,
+   "pb": 8.5,
+   "dy": 0.62,
+   "index_returns": {
+    "1M": 0.014683,
+    "3M": -0.082798,
+    "12M": null
+   },
+   "members": [
+    "HAL",
+    "BEL",
+    "ABB",
+    "SIEMENS",
+    "TMCV",
+    "POWERINDIA",
+    "CGPOWER",
+    "POLYCAB",
+    "CUMMINSIND",
+    "ENRIN",
+    "MAZDOCK"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 11
+  },
+  {
+   "group": "Chemicals",
+   "index": "Nifty Chemicals",
+   "index_is_fallback": false,
+   "index_close": 28736.65,
+   "pe": 41.5,
+   "pb": 3.79,
+   "dy": 0.53,
+   "index_returns": {
+    "1M": 0.018075,
+    "3M": -0.023466,
+    "12M": 0.016937
+   },
+   "members": [
+    "PIDILITIND",
+    "SOLARINDS"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 2
+  },
+  {
+   "group": "Construction",
+   "index": "Nifty Construction",
+   "index_is_fallback": false,
+   "index_close": 11012.57,
+   "pe": 17.45,
+   "pb": 2.26,
+   "dy": 0.98,
+   "index_returns": {
+    "1M": -0.016619,
+    "3M": -0.072859,
+    "12M": null
+   },
+   "members": [
+    "LT"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 1
+  },
+  {
+   "group": "Construction Materials",
+   "index": "Nifty Cement",
+   "index_is_fallback": false,
+   "index_close": 13233.25,
+   "pe": 30.47,
+   "pb": 1.91,
+   "dy": 0.71,
+   "index_returns": {
+    "1M": -0.109505,
+    "3M": -0.072373,
+    "12M": null
+   },
+   "members": [
+    "ULTRACEMCO",
+    "GRASIM",
+    "AMBUJACEM"
+   ],
+   "in_preview_top10": 1,
+   "eligible": 3
+  },
+  {
+   "group": "Consumer Durables",
+   "index": "Nifty Consumer Durables",
+   "index_is_fallback": false,
+   "index_close": 37282.8,
+   "pe": 57.07,
+   "pb": 9.6,
+   "dy": 0.46,
+   "index_returns": {
+    "1M": -0.035716,
+    "3M": -0.024016,
+    "12M": 0.011298
+   },
+   "members": [
+    "TITAN",
+    "ASIANPAINT"
+   ],
+   "in_preview_top10": 1,
+   "eligible": 2
+  },
+  {
+   "group": "Consumer Services",
+   "index": "Nifty Consumer Services",
+   "index_is_fallback": false,
+   "index_close": 3838.08,
+   "pe": 112.71,
+   "pb": 7.8,
+   "dy": 0.17,
+   "index_returns": {
+    "1M": 0.010678,
+    "3M": 0.03476,
+    "12M": null
+   },
+   "members": [
+    "ETERNAL",
+    "TRENT",
+    "DMART"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 3
+  },
+  {
+   "group": "Fast Moving Consumer Goods",
+   "index": "Nifty FMCG",
+   "index_is_fallback": false,
+   "index_close": 47574.65,
+   "pe": 33.41,
+   "pb": 7.9,
+   "dy": 2.43,
+   "index_returns": {
+    "1M": -0.05123,
+    "3M": 0.028433,
+    "12M": -0.128724
+   },
+   "members": [
+    "NESTLEIND",
+    "TATACONSUM",
+    "HINDUNILVR",
+    "ITC",
+    "BRITANNIA",
+    "GODREJCP",
+    "VBL"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 7
+  },
+  {
+   "group": "Financial Services: PSU banks",
+   "index": "Nifty PSU Bank",
+   "index_is_fallback": false,
+   "index_close": 9227.85,
+   "pe": 7.91,
+   "pb": 1.28,
+   "dy": 2.26,
+   "index_returns": {
+    "1M": -0.03826,
+    "3M": 0.103091,
+    "12M": 0.109343
+   },
+   "members": [
+    "SBIN",
+    "PNB",
+    "UNIONBANK",
+    "BANKBARODA",
+    "CANBK"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 5
+  },
+  {
+   "group": "Financial Services: other",
+   "index": "Nifty Financial Services",
+   "index_is_fallback": false,
+   "index_close": 28273.35,
+   "pe": 16.64,
+   "pb": 2.61,
+   "dy": 0.89,
+   "index_returns": {
+    "1M": -0.01709,
+    "3M": 0.105946,
+    "12M": 0.03748
+   },
+   "members": [
+    "BAJAJFINSV",
+    "SBILIFE",
+    "BAJFINANCE",
+    "BAJAJHLDNG",
+    "TATACAP",
+    "HDFCLIFE",
+    "CHOLAFIN",
+    "BSE",
+    "HDFCAMC",
+    "SHRIRAMFIN",
+    "JIOFIN",
+    "PFC",
+    "IRFC",
+    "MUTHOOTFIN"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 14
+  },
+  {
+   "group": "Financial Services: private banks",
+   "index": "Nifty Private Bank",
+   "index_is_fallback": false,
+   "index_close": 31260.45,
+   "pe": 17.92,
+   "pb": 2.24,
+   "dy": 0.58,
+   "index_returns": {
+    "1M": -0.002473,
+    "3M": 0.14242,
+    "12M": 0.103109
+   },
+   "members": [
+    "ICICIBANK",
+    "KOTAKBANK",
+    "AXISBANK",
+    "HDFCBANK"
+   ],
+   "in_preview_top10": 2,
+   "eligible": 4
+  },
+  {
+   "group": "Healthcare",
+   "index": "Nifty Healthcare Index",
+   "index_is_fallback": false,
+   "index_close": 19085.25,
+   "pe": 51.55,
+   "pb": 6.31,
+   "dy": 0.44,
+   "index_returns": {
+    "1M": 0.071988,
+    "3M": 0.131437,
+    "12M": 0.310206
+   },
+   "members": [
+    "APOLLOHOSP",
+    "TORNTPHARM",
+    "DIVISLAB",
+    "ZYDUSLIFE",
+    "SUNPHARMA",
+    "DRREDDY",
+    "CIPLA",
+    "MAXHEALTH"
+   ],
+   "in_preview_top10": 4,
+   "eligible": 8
+  },
+  {
+   "group": "Information Technology",
+   "index": "Nifty IT",
+   "index_is_fallback": false,
+   "index_close": 31582.5,
+   "pe": 19.28,
+   "pb": 5.51,
+   "dy": 3.63,
+   "index_returns": {
+    "1M": -0.019407,
+    "3M": 0.114648,
+    "12M": -0.172628
+   },
+   "members": [
+    "TECHM",
+    "WIPRO",
+    "HCLTECH",
+    "TCS",
+    "LTM",
+    "INFY"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 6
+  },
+  {
+   "group": "Metals & Mining",
+   "index": "Nifty Metal",
+   "index_is_fallback": false,
+   "index_close": 11410.95,
+   "pe": 13.5,
+   "pb": 2.43,
+   "dy": 1.59,
+   "index_returns": {
+    "1M": -0.014471,
+    "3M": -0.142185,
+    "12M": 0.087778
+   },
+   "members": [
+    "JSWSTEEL",
+    "JINDALSTEL",
+    "HINDALCO",
+    "TATASTEEL",
+    "ADANIENT",
+    "VEDL",
+    "HINDZINC",
+    "VAML"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 7
+  },
+  {
+   "group": "Oil Gas & Consumable Fuels",
+   "index": "Nifty Oil & Gas",
+   "index_is_fallback": false,
+   "index_close": 10952.85,
+   "pe": 9.55,
+   "pb": 1.35,
+   "dy": 2.97,
+   "index_returns": {
+    "1M": -0.040785,
+    "3M": -0.004757,
+    "12M": -0.078404
+   },
+   "members": [
+    "GAIL",
+    "RELIANCE",
+    "COALINDIA",
+    "ONGC",
+    "IOC",
+    "BPCL"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 6
+  },
+  {
+   "group": "Power",
+   "index": "Nifty Power",
+   "index_is_fallback": false,
+   "index_close": 7853.1,
+   "pe": 16.81,
+   "pb": 2.2,
+   "dy": 1.66,
+   "index_returns": {
+    "1M": -0.040624,
+    "3M": -0.074303,
+    "12M": null
+   },
+   "members": [
+    "POWERGRID",
+    "NTPC",
+    "TATAPOWER",
+    "ADANIPOWER",
+    "ADANIENSOL",
+    "ADANIGREEN"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 6
+  },
+  {
+   "group": "Realty",
+   "index": "Nifty Realty",
+   "index_is_fallback": false,
+   "index_close": 915.75,
+   "pe": 38.47,
+   "pb": 4.0,
+   "dy": 0.45,
+   "index_returns": {
+    "1M": -0.027866,
+    "3M": 0.051378,
+    "12M": 0.055741
+   },
+   "members": [
+    "DLF"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 1
+  },
+  {
+   "group": "Services",
+   "index": "Nifty Transportation & Logistics",
+   "index_is_fallback": false,
+   "index_close": 26276.25,
+   "pe": 41.68,
+   "pb": 5.13,
+   "dy": 0.74,
+   "index_returns": {
+    "1M": -0.01966,
+    "3M": 0.029168,
+    "12M": 0.034121
+   },
+   "members": [
+    "ADANIPORTS",
+    "INDIGO"
+   ],
+   "in_preview_top10": 0,
+   "eligible": 2
+  },
+  {
+   "group": "Telecommunication",
+   "index": "Nifty Telecommunications",
+   "index_is_fallback": false,
+   "index_close": 3393.89,
+   "pe": 12.8,
+   "pb": 7.18,
+   "dy": 1.39,
+   "index_returns": {
+    "1M": -0.050546,
+    "3M": -0.107061,
+    "12M": null
+   },
+   "members": [
+    "BHARTIARTL",
+    "IDEA"
+   ],
+   "in_preview_top10": 1,
+   "eligible": 2
+  }
+ ],
+ "stocks": [
+  {
+   "symbol": "ABB",
+   "company": "ABB India Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE117A01022",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 7570.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.000396,
+    "1W": 0.003979,
+    "1M": 0.077043,
+    "3M": 0.063202,
+    "6M": 0.086473,
+    "12M": 0.463933
+   },
+   "high_52w": 7924.5,
+   "low_52w": 4637.5,
+   "signals": {
+    "MOM_12_1_VOL": 17.528987,
+    "MOM_6_1_VOL": 0.477937,
+    "LOW_VOL_12M": -0.020493,
+    "BLEND_50_50": 0.525773,
+    "MOM_FAMILY": 0.675258
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 10,
+    "MOM_6_1_VOL": 55,
+    "LOW_VOL_12M": 69,
+    "BLEND_50_50": 45
+   }
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "company": "Adani Energy Solutions Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE931S01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1258.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.022432,
+    "1W": -0.041889,
+    "1M": -0.106534,
+    "3M": -0.088406,
+    "6M": -0.159035,
+    "12M": 0.286891
+   },
+   "high_52w": 1789.0,
+   "low_52w": 803.1,
+   "signals": {
+    "MOM_12_1_VOL": 16.605318,
+    "MOM_6_1_VOL": -2.617538,
+    "LOW_VOL_12M": -0.026518,
+    "BLEND_50_50": 0.324742,
+    "MOM_FAMILY": 0.582474
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 12,
+    "MOM_6_1_VOL": 71,
+    "LOW_VOL_12M": 96,
+    "BLEND_50_50": 76
+   }
+  },
+  {
+   "symbol": "ADANIENT",
+   "company": "Adani Enterprises Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE423A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2286.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.011858,
+    "1W": -0.047841,
+    "1M": -0.143039,
+    "3M": -0.236002,
+    "6M": -0.255041,
+    "12M": 0.024323
+   },
+   "high_52w": 3245.0,
+   "low_52w": 1753.0,
+   "signals": {
+    "MOM_12_1_VOL": 8.350382,
+    "MOM_6_1_VOL": -6.410045,
+    "LOW_VOL_12M": -0.023388,
+    "BLEND_50_50": 0.278351,
+    "MOM_FAMILY": 0.443299
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 30,
+    "MOM_6_1_VOL": 80,
+    "LOW_VOL_12M": 87,
+    "BLEND_50_50": 81
+   }
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "company": "Adani Green Energy Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE364U01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1072.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.016785,
+    "1W": -0.036485,
+    "1M": -0.214218,
+    "3M": -0.175801,
+    "6M": -0.297102,
+    "12M": 0.050456
+   },
+   "high_52w": 1631.5,
+   "low_52w": 765.0,
+   "signals": {
+    "MOM_12_1_VOL": 12.307744,
+    "MOM_6_1_VOL": -4.638851,
+    "LOW_VOL_12M": -0.027367,
+    "BLEND_50_50": 0.268041,
+    "MOM_FAMILY": 0.520619
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 21,
+    "MOM_6_1_VOL": 74,
+    "LOW_VOL_12M": 97,
+    "BLEND_50_50": 85
+   }
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "company": "Adani Ports and Special Economic Zone Ltd.",
+   "industry": "Services",
+   "group": "Services",
+   "entity_id": "INE742F01042",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1797.3,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.014584,
+    "1W": -0.019048,
+    "1M": -0.066968,
+    "3M": -0.005533,
+    "6M": -0.008824,
+    "12M": 0.209244
+   },
+   "high_52w": 1979.0,
+   "low_52w": 1292.0,
+   "signals": {
+    "MOM_12_1_VOL": 15.128167,
+    "MOM_6_1_VOL": 3.668118,
+    "LOW_VOL_12M": -0.019569,
+    "BLEND_50_50": 0.57732,
+    "MOM_FAMILY": 0.747423
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 13,
+    "MOM_6_1_VOL": 38,
+    "LOW_VOL_12M": 64,
+    "BLEND_50_50": 33
+   }
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "company": "Adani Power Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE814H01029",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 191.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.009194,
+    "1W": -0.002715,
+    "1M": -0.072816,
+    "3M": -0.067383,
+    "6M": -0.168698,
+    "12M": 0.335664
+   },
+   "high_52w": 254.2,
+   "low_52w": 128.1,
+   "signals": {
+    "MOM_12_1_VOL": 19.984419,
+    "MOM_6_1_VOL": -5.44443,
+    "LOW_VOL_12M": -0.022045,
+    "BLEND_50_50": 0.396907,
+    "MOM_FAMILY": 0.57732
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 7,
+    "MOM_6_1_VOL": 77,
+    "LOW_VOL_12M": 81,
+    "BLEND_50_50": 66
+   }
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "company": "Ambuja Cements Ltd.",
+   "industry": "Construction Materials",
+   "group": "Construction Materials",
+   "entity_id": "INE079A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 327.9,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006364,
+    "1W": -0.049152,
+    "1M": -0.16352,
+    "3M": -0.165118,
+    "6M": -0.231814,
+    "12M": -0.394236
+   },
+   "high_52w": 573.1,
+   "low_52w": 315.5,
+   "signals": {
+    "MOM_12_1_VOL": -14.429616,
+    "MOM_6_1_VOL": -4.829349,
+    "LOW_VOL_12M": -0.019115,
+    "BLEND_50_50": 0.221649,
+    "MOM_FAMILY": 0.128866
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 95,
+    "MOM_6_1_VOL": 76,
+    "LOW_VOL_12M": 60,
+    "BLEND_50_50": 89
+   }
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "company": "Apollo Hospitals Enterprise Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE437A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 9457.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.002847,
+    "1W": -0.012323,
+    "1M": 0.016935,
+    "3M": 0.042838,
+    "6M": 0.103108,
+    "12M": 0.366395
+   },
+   "high_52w": 9720.0,
+   "low_52w": 6696.5,
+   "signals": {
+    "MOM_12_1_VOL": 24.851675,
+    "MOM_6_1_VOL": 5.605668,
+    "LOW_VOL_12M": -0.013828,
+    "BLEND_50_50": 0.943299,
+    "MOM_FAMILY": 0.871134
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 2,
+    "MOM_6_1_VOL": 25,
+    "LOW_VOL_12M": 4,
+    "BLEND_50_50": 1
+   }
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Ltd.",
+   "industry": "Consumer Durables",
+   "group": "Consumer Durables",
+   "entity_id": "INE021A01026",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2470.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.017893,
+    "1W": -0.03493,
+    "1M": -0.057684,
+    "3M": 0.00611,
+    "6M": -0.074039,
+    "12M": -0.113329
+   },
+   "high_52w": 2914.5,
+   "low_52w": 2115.0,
+   "signals": {
+    "MOM_12_1_VOL": -3.899798,
+    "MOM_6_1_VOL": -1.310485,
+    "LOW_VOL_12M": -0.015142,
+    "BLEND_50_50": 0.546392,
+    "MOM_FAMILY": 0.309278
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 71,
+    "MOM_6_1_VOL": 65,
+    "LOW_VOL_12M": 15,
+    "BLEND_50_50": 42
+   }
+  },
+  {
+   "symbol": "AXISBANK",
+   "company": "Axis Bank Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: private banks",
+   "entity_id": "INE238A01034",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1393.3,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.005567,
+    "1W": -0.02546,
+    "1M": -0.017488,
+    "3M": 0.120737,
+    "6M": 0.006356,
+    "12M": 0.137666
+   },
+   "high_52w": 1481.0,
+   "low_52w": 1150.3,
+   "signals": {
+    "MOM_12_1_VOL": 9.692492,
+    "MOM_6_1_VOL": 1.549484,
+    "LOW_VOL_12M": -0.016293,
+    "BLEND_50_50": 0.703608,
+    "MOM_FAMILY": 0.649485
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 25,
+    "MOM_6_1_VOL": 45,
+    "LOW_VOL_12M": 33,
+    "BLEND_50_50": 17
+   }
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "company": "Bajaj Auto Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE917I01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 10385.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.003382,
+    "1W": 0.007177,
+    "1M": -0.044442,
+    "3M": -0.089035,
+    "6M": 0.065128,
+    "12M": 0.16751
+   },
+   "high_52w": 12470.0,
+   "low_52w": 8624.0,
+   "signals": {
+    "MOM_12_1_VOL": 13.78295,
+    "MOM_6_1_VOL": 7.127921,
+    "LOW_VOL_12M": -0.016093,
+    "BLEND_50_50": 0.793814,
+    "MOM_FAMILY": 0.819588
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 17,
+    "MOM_6_1_VOL": 20,
+    "LOW_VOL_12M": 29,
+    "BLEND_50_50": 8
+   }
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "company": "Bajaj Finserv Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE918I01026",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1823.7,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.001205,
+    "1W": -0.016873,
+    "1M": -0.052623,
+    "3M": -0.012348,
+    "6M": 0.024263,
+    "12M": -0.097714
+   },
+   "high_52w": 2118.5,
+   "low_52w": 1597.0,
+   "signals": {
+    "MOM_12_1_VOL": -3.078444,
+    "MOM_6_1_VOL": 5.352131,
+    "LOW_VOL_12M": -0.015461,
+    "BLEND_50_50": 0.670103,
+    "MOM_FAMILY": 0.530928
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 66,
+    "MOM_6_1_VOL": 27,
+    "LOW_VOL_12M": 21,
+    "BLEND_50_50": 23
+   }
+  },
+  {
+   "symbol": "BAJAJHLDNG",
+   "company": "Bajaj Holdings & Investment Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE118A01012",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 11376.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.014894,
+    "1W": -0.025694,
+    "1M": -0.004376,
+    "3M": -0.006376,
+    "6M": 0.074931,
+    "12M": 0.027457
+   },
+   "high_52w": 12899.0,
+   "low_52w": 8588.0,
+   "signals": {
+    "MOM_12_1_VOL": 1.777809,
+    "MOM_6_1_VOL": 4.308461,
+    "LOW_VOL_12M": -0.017984,
+    "BLEND_50_50": 0.543814,
+    "MOM_FAMILY": 0.551546
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 54,
+    "MOM_6_1_VOL": 35,
+    "LOW_VOL_12M": 49,
+    "BLEND_50_50": 43
+   }
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE296A01032",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1075.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.01104,
+    "1W": 0.002238,
+    "1M": -0.049808,
+    "3M": 0.030483,
+    "6M": 0.084818,
+    "12M": 0.07543
+   },
+   "high_52w": 1176.4,
+   "low_52w": 787.9,
+   "signals": {
+    "MOM_12_1_VOL": 6.609232,
+    "MOM_6_1_VOL": 7.23712,
+    "LOW_VOL_12M": -0.019942,
+    "BLEND_50_50": 0.554124,
+    "MOM_FAMILY": 0.726804
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 38,
+    "MOM_6_1_VOL": 17,
+    "LOW_VOL_12M": 67,
+    "BLEND_50_50": 41
+   }
+  },
+  {
+   "symbol": "BANKBARODA",
+   "company": "Bank of Baroda",
+   "industry": "Financial Services",
+   "group": "Financial Services: PSU banks",
+   "entity_id": "INE028A01039",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 294.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.000679,
+    "1W": 0.011506,
+    "1M": 0.065369,
+    "3M": 0.243298,
+    "6M": 0.052161,
+    "12M": 0.023992
+   },
+   "high_52w": 325.5,
+   "low_52w": 223.82,
+   "signals": {
+    "MOM_12_1_VOL": -2.052234,
+    "MOM_6_1_VOL": -0.693312,
+    "LOW_VOL_12M": -0.018925,
+    "BLEND_50_50": 0.368557,
+    "MOM_FAMILY": 0.360825
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 64,
+    "MOM_6_1_VOL": 62,
+    "LOW_VOL_12M": 58,
+    "BLEND_50_50": 71
+   }
+  },
+  {
+   "symbol": "BEL",
+   "company": "Bharat Electronics Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE263A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 412.4,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.027244,
+    "1W": -0.025059,
+    "1M": 0.020035,
+    "3M": 0.041283,
+    "6M": -0.002781,
+    "12M": 0.069502
+   },
+   "high_52w": 473.45,
+   "low_52w": 354.55,
+   "signals": {
+    "MOM_12_1_VOL": 3.019251,
+    "MOM_6_1_VOL": -1.632904,
+    "LOW_VOL_12M": -0.016062,
+    "BLEND_50_50": 0.561856,
+    "MOM_FAMILY": 0.412371
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 48,
+    "MOM_6_1_VOL": 68,
+    "LOW_VOL_12M": 28,
+    "BLEND_50_50": 39
+   }
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Ltd.",
+   "industry": "Telecommunication",
+   "group": "Telecommunication",
+   "entity_id": "INE397D01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1940.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.025126,
+    "1W": -0.048086,
+    "1M": -0.083825,
+    "3M": 0.058259,
+    "6M": 0.033399,
+    "12M": -0.079696
+   },
+   "high_52w": 2172.9,
+   "low_52w": 1726.3,
+   "signals": {
+    "MOM_12_1_VOL": 0.32389,
+    "MOM_6_1_VOL": 8.791379,
+    "LOW_VOL_12M": -0.013914,
+    "BLEND_50_50": 0.847938,
+    "MOM_FAMILY": 0.649485
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 57,
+    "MOM_6_1_VOL": 13,
+    "LOW_VOL_12M": 5,
+    "BLEND_50_50": 5
+   }
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "company": "Bosch Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE323A01026",
+   "eligible": false,
+   "reason": "on hold: -11.3% on 2026-12-24; released after 2 sessions unless a factor appears",
+   "hold": {
+    "level": "soft",
+    "since": "2026-12-24",
+    "pending": null,
+    "reason": "-11.3% on 2026-12-24; released after 2 sessions unless a factor appears"
+   },
+   "flags": [
+    {
+     "date": "2026-12-23",
+     "text": "factor 0.050000 applied; the adjusted move is still +19.5%"
+    }
+   ],
+   "close": 2900.0,
+   "close_date": "2026-12-24",
+   "returns": {},
+   "high_52w": null,
+   "low_52w": null,
+   "signals": null,
+   "ranks": null
+  },
+  {
+   "symbol": "BPCL",
+   "company": "Bharat Petroleum Corporation Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE029A01011",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 291.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.005962,
+    "1W": -0.011852,
+    "1M": -0.058558,
+    "3M": -0.075851,
+    "6M": -0.075705,
+    "12M": -0.207819
+   },
+   "high_52w": 391.65,
+   "low_52w": 266.6,
+   "signals": {
+    "MOM_12_1_VOL": -8.41853,
+    "MOM_6_1_VOL": -1.198389,
+    "LOW_VOL_12M": -0.018833,
+    "BLEND_50_50": 0.301546,
+    "MOM_FAMILY": 0.257732
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 82,
+    "MOM_6_1_VOL": 64,
+    "LOW_VOL_12M": 57,
+    "BLEND_50_50": 78
+   }
+  },
+  {
+   "symbol": "BRITANNIA",
+   "company": "Britannia Industries Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE216A01030",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4691.6,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.011254,
+    "1W": -0.038607,
+    "1M": -0.075765,
+    "3M": -0.048164,
+    "6M": -0.108485,
+    "12M": -0.230381
+   },
+   "high_52w": 6271.0,
+   "low_52w": 4499.9,
+   "signals": {
+    "MOM_12_1_VOL": -11.991068,
+    "MOM_6_1_VOL": -2.373806,
+    "LOW_VOL_12M": -0.013951,
+    "BLEND_50_50": 0.515464,
+    "MOM_FAMILY": 0.190722
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 89,
+    "MOM_6_1_VOL": 70,
+    "LOW_VOL_12M": 7,
+    "BLEND_50_50": 47
+   }
+  },
+  {
+   "symbol": "BSE",
+   "company": "BSE Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE118H01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4251.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.014169,
+    "1W": 0.075386,
+    "1M": 0.126033,
+    "3M": 0.299722,
+    "6M": 0.093758,
+    "12M": 0.616043
+   },
+   "high_52w": 4446.8,
+   "low_52w": 2377.4,
+   "signals": {
+    "MOM_12_1_VOL": 18.132094,
+    "MOM_6_1_VOL": -1.323874,
+    "LOW_VOL_12M": -0.024,
+    "BLEND_50_50": 0.386598,
+    "MOM_FAMILY": 0.628866
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 8,
+    "MOM_6_1_VOL": 66,
+    "LOW_VOL_12M": 91,
+    "BLEND_50_50": 67
+   }
+  },
+  {
+   "symbol": "CANBK",
+   "company": "Canara Bank",
+   "industry": "Financial Services",
+   "group": "Financial Services: PSU banks",
+   "entity_id": "INE476A01022",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 123.74,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.002097,
+    "1W": -0.013238,
+    "1M": -0.072831,
+    "3M": -0.017937,
+    "6M": -0.049251,
+    "12M": -0.17622
+   },
+   "high_52w": 162.89,
+   "low_52w": 114.63,
+   "signals": {
+    "MOM_12_1_VOL": -5.769842,
+    "MOM_6_1_VOL": 1.469444,
+    "LOW_VOL_12M": -0.019326,
+    "BLEND_50_50": 0.360825,
+    "MOM_FAMILY": 0.381443
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 76,
+    "MOM_6_1_VOL": 46,
+    "LOW_VOL_12M": 62,
+    "BLEND_50_50": 72
+   }
+  },
+  {
+   "symbol": "CGPOWER",
+   "company": "CG Power and Industrial Solutions Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE067A01029",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 777.9,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.015316,
+    "1W": -0.044349,
+    "1M": -0.001284,
+    "3M": -0.130838,
+    "6M": -0.153951,
+    "12M": 0.160352
+   },
+   "high_52w": 980.9,
+   "low_52w": 525.5,
+   "signals": {
+    "MOM_12_1_VOL": 7.119746,
+    "MOM_6_1_VOL": -7.087426,
+    "LOW_VOL_12M": -0.022732,
+    "BLEND_50_50": 0.280928,
+    "MOM_FAMILY": 0.417526
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 33,
+    "MOM_6_1_VOL": 82,
+    "LOW_VOL_12M": 84,
+    "BLEND_50_50": 79
+   }
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "company": "Cholamandalam Investment and Finance Company Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE121A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1743.1,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.005248,
+    "1W": 0.000689,
+    "1M": -0.066863,
+    "3M": -0.017418,
+    "6M": -0.027776,
+    "12M": 0.041589
+   },
+   "high_52w": 1952.5,
+   "low_52w": 1299.4,
+   "signals": {
+    "MOM_12_1_VOL": 5.410712,
+    "MOM_6_1_VOL": 2.259538,
+    "LOW_VOL_12M": -0.02148,
+    "BLEND_50_50": 0.404639,
+    "MOM_FAMILY": 0.561856
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 44,
+    "MOM_6_1_VOL": 43,
+    "LOW_VOL_12M": 78,
+    "BLEND_50_50": 65
+   }
+  },
+  {
+   "symbol": "CIPLA",
+   "company": "Cipla Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE059A01026",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1536.6,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.017833,
+    "1W": 0.010589,
+    "1M": 0.072146,
+    "3M": 0.111063,
+    "6M": 0.068642,
+    "12M": 0.026521
+   },
+   "high_52w": 1594.9,
+   "low_52w": 1165.7,
+   "signals": {
+    "MOM_12_1_VOL": -3.171518,
+    "MOM_6_1_VOL": -0.284916,
+    "LOW_VOL_12M": -0.013418,
+    "BLEND_50_50": 0.659794,
+    "MOM_FAMILY": 0.365979
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 67,
+    "MOM_6_1_VOL": 58,
+    "LOW_VOL_12M": 3,
+    "BLEND_50_50": 26
+   }
+  },
+  {
+   "symbol": "COALINDIA",
+   "company": "Coal India Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE522F01014",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 383.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.001569,
+    "1W": -0.011103,
+    "1M": -0.005195,
+    "3M": -0.097868,
+    "6M": -0.132994,
+    "12M": -0.004548
+   },
+   "high_52w": 491.25,
+   "low_52w": 380.05,
+   "signals": {
+    "MOM_12_1_VOL": 0.042419,
+    "MOM_6_1_VOL": -10.557855,
+    "LOW_VOL_12M": -0.015318,
+    "BLEND_50_50": 0.489691,
+    "MOM_FAMILY": 0.237113
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 59,
+    "MOM_6_1_VOL": 91,
+    "LOW_VOL_12M": 18,
+    "BLEND_50_50": 53
+   }
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "company": "Cummins India Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE298A01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4219.7,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.018446,
+    "1W": -0.012936,
+    "1M": 0.037546,
+    "3M": -0.157745,
+    "6M": -0.240446,
+    "12M": -0.064928
+   },
+   "high_52w": 6100.0,
+   "low_52w": 3883.1,
+   "signals": {
+    "MOM_12_1_VOL": -4.676581,
+    "MOM_6_1_VOL": -12.962099,
+    "LOW_VOL_12M": -0.021119,
+    "BLEND_50_50": 0.149485,
+    "MOM_FAMILY": 0.14433
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 75,
+    "MOM_6_1_VOL": 93,
+    "LOW_VOL_12M": 75,
+    "BLEND_50_50": 92
+   }
+  },
+  {
+   "symbol": "DIVISLAB",
+   "company": "Divi's Laboratories Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE361B01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 12929.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.003259,
+    "1W": 0.015313,
+    "1M": 0.103487,
+    "3M": 0.343412,
+    "6M": 0.914415,
+    "12M": 1.054505
+   },
+   "high_52w": 13040.0,
+   "low_52w": 5647.5,
+   "signals": {
+    "MOM_12_1_VOL": 52.489733,
+    "MOM_6_1_VOL": 40.069453,
+    "LOW_VOL_12M": -0.016419,
+    "BLEND_50_50": 0.824742,
+    "MOM_FAMILY": 1.0
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 1,
+    "MOM_6_1_VOL": 1,
+    "LOW_VOL_12M": 35,
+    "BLEND_50_50": 6
+   }
+  },
+  {
+   "symbol": "DLF",
+   "company": "DLF Ltd.",
+   "industry": "Realty",
+   "group": "Realty",
+   "entity_id": "INE271C01023",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 779.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.013171,
+    "1W": -0.034508,
+    "1M": -0.019874,
+    "3M": 0.15437,
+    "6M": 0.260535,
+    "12M": 0.140682
+   },
+   "high_52w": 816.0,
+   "low_52w": 489.4,
+   "signals": {
+    "MOM_12_1_VOL": 8.418792,
+    "MOM_6_1_VOL": 16.605667,
+    "LOW_VOL_12M": -0.019458,
+    "BLEND_50_50": 0.623711,
+    "MOM_FAMILY": 0.835052
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 28,
+    "MOM_6_1_VOL": 6,
+    "LOW_VOL_12M": 63,
+    "BLEND_50_50": 29
+   }
+  },
+  {
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Ltd.",
+   "industry": "Consumer Services",
+   "group": "Consumer Services",
+   "entity_id": "INE192R01011",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3430.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.010387,
+    "1W": -0.02554,
+    "1M": -0.0451,
+    "3M": -0.10556,
+    "6M": -0.208948,
+    "12M": -0.103549
+   },
+   "high_52w": 4644.0,
+   "low_52w": 3102.3,
+   "signals": {
+    "MOM_12_1_VOL": -3.674143,
+    "MOM_6_1_VOL": -10.667292,
+    "LOW_VOL_12M": -0.01666,
+    "BLEND_50_50": 0.350515,
+    "MOM_FAMILY": 0.180412
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 69,
+    "MOM_6_1_VOL": 92,
+    "LOW_VOL_12M": 38,
+    "BLEND_50_50": 73
+   }
+  },
+  {
+   "symbol": "DRREDDY",
+   "company": "Dr. Reddy's Laboratories Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE089A01031",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1329.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.011524,
+    "1W": -0.047022,
+    "1M": -0.048999,
+    "3M": 0.097672,
+    "6M": 0.000828,
+    "12M": 0.045204
+   },
+   "high_52w": 1452.3,
+   "low_52w": 1101.0,
+   "signals": {
+    "MOM_12_1_VOL": 6.215608,
+    "MOM_6_1_VOL": 3.375727,
+    "LOW_VOL_12M": -0.015937,
+    "BLEND_50_50": 0.695876,
+    "MOM_FAMILY": 0.597938
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 40,
+    "MOM_6_1_VOL": 40,
+    "LOW_VOL_12M": 27,
+    "BLEND_50_50": 19
+   }
+  },
+  {
+   "symbol": "EICHERMOT",
+   "company": "Eicher Motors Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE066A01021",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 8335.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.00821,
+    "1W": -0.002513,
+    "1M": -0.00012,
+    "3M": 0.115797,
+    "6M": 0.100766,
+    "12M": 0.168267
+   },
+   "high_52w": 8530.0,
+   "low_52w": 6442.0,
+   "signals": {
+    "MOM_12_1_VOL": 9.636485,
+    "MOM_6_1_VOL": 7.118732,
+    "LOW_VOL_12M": -0.017476,
+    "BLEND_50_50": 0.695876,
+    "MOM_FAMILY": 0.768041
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 26,
+    "MOM_6_1_VOL": 21,
+    "LOW_VOL_12M": 43,
+    "BLEND_50_50": 20
+   }
+  },
+  {
+   "symbol": "ENRIN",
+   "company": "Siemens Energy India Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE1NPP01017",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3320.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.018041,
+    "1W": -0.035947,
+    "1M": 0.117912,
+    "3M": 0.032914,
+    "6M": -0.108743,
+    "12M": 0.117273
+   },
+   "high_52w": 3968.0,
+   "low_52w": 2115.0,
+   "signals": {
+    "MOM_12_1_VOL": -0.022127,
+    "MOM_6_1_VOL": -7.933712,
+    "LOW_VOL_12M": -0.025854,
+    "BLEND_50_50": 0.113402,
+    "MOM_FAMILY": 0.268041
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 60,
+    "MOM_6_1_VOL": 84,
+    "LOW_VOL_12M": 95,
+    "BLEND_50_50": 96
+   }
+  },
+  {
+   "symbol": "ETERNAL",
+   "company": "Eternal Ltd.",
+   "industry": "Consumer Services",
+   "group": "Consumer Services",
+   "entity_id": "INE758T01015",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 407.15,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.008161,
+    "1W": -0.012611,
+    "1M": 0.095373,
+    "3M": 0.188239,
+    "6M": 0.588258,
+    "12M": 0.431359
+   },
+   "high_52w": 414.0,
+   "low_52w": 212.6,
+   "signals": {
+    "MOM_12_1_VOL": 14.362226,
+    "MOM_6_1_VOL": 24.712333,
+    "LOW_VOL_12M": -0.021357,
+    "BLEND_50_50": 0.608247,
+    "MOM_FAMILY": 0.917526
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 16,
+    "MOM_6_1_VOL": 2,
+    "LOW_VOL_12M": 76,
+    "BLEND_50_50": 30
+   }
+  },
+  {
+   "symbol": "GAIL",
+   "company": "GAIL (India) Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE129A01019",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 180.61,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.01144,
+    "1W": -0.034223,
+    "1M": -0.036747,
+    "3M": 0.04429,
+    "6M": 0.03247,
+    "12M": 0.068256
+   },
+   "high_52w": 203.0,
+   "low_52w": 134.36,
+   "signals": {
+    "MOM_12_1_VOL": 6.400998,
+    "MOM_6_1_VOL": 4.562011,
+    "LOW_VOL_12M": -0.01703,
+    "BLEND_50_50": 0.662371,
+    "MOM_FAMILY": 0.64433
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 39,
+    "MOM_6_1_VOL": 32,
+    "LOW_VOL_12M": 39,
+    "BLEND_50_50": 25
+   }
+  },
+  {
+   "symbol": "GODREJCP",
+   "company": "Godrej Consumer Products Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE102D01028",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 847.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.026437,
+    "1W": -0.054582,
+    "1M": -0.120457,
+    "3M": -0.037226,
+    "6M": -0.170015,
+    "12M": -0.282021
+   },
+   "high_52w": 1273.9,
+   "low_52w": 777.2,
+   "signals": {
+    "MOM_12_1_VOL": -10.520812,
+    "MOM_6_1_VOL": -3.101862,
+    "LOW_VOL_12M": -0.01746,
+    "BLEND_50_50": 0.350515,
+    "MOM_FAMILY": 0.201031
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 85,
+    "MOM_6_1_VOL": 72,
+    "LOW_VOL_12M": 42,
+    "BLEND_50_50": 74
+   }
+  },
+  {
+   "symbol": "GRASIM",
+   "company": "Grasim Industries Ltd.",
+   "industry": "Construction Materials",
+   "group": "Construction Materials",
+   "entity_id": "INE047A01021",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3123.4,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.006574,
+    "1W": 0.00502,
+    "1M": -0.012207,
+    "3M": -0.020417,
+    "6M": -0.001439,
+    "12M": 0.112877
+   },
+   "high_52w": 3411.1,
+   "low_52w": 2502.5,
+   "signals": {
+    "MOM_12_1_VOL": 8.386401,
+    "MOM_6_1_VOL": 0.743496,
+    "LOW_VOL_12M": -0.015099,
+    "BLEND_50_50": 0.755155,
+    "MOM_FAMILY": 0.592784
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 29,
+    "MOM_6_1_VOL": 52,
+    "LOW_VOL_12M": 14,
+    "BLEND_50_50": 14
+   }
+  },
+  {
+   "symbol": "HAL",
+   "company": "Hindustan Aeronautics Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE066F01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 5678.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.008556,
+    "1W": 0.046443,
+    "1M": 0.150324,
+    "3M": 0.174111,
+    "6M": 0.299641,
+    "12M": 0.342825
+   },
+   "high_52w": 5965.0,
+   "low_52w": 3479.1,
+   "signals": {
+    "MOM_12_1_VOL": 9.346416,
+    "MOM_6_1_VOL": 8.516128,
+    "LOW_VOL_12M": -0.017905,
+    "BLEND_50_50": 0.688144,
+    "MOM_FAMILY": 0.793814
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 27,
+    "MOM_6_1_VOL": 15,
+    "LOW_VOL_12M": 47,
+    "BLEND_50_50": 21
+   }
+  },
+  {
+   "symbol": "HCLTECH",
+   "company": "HCL Technologies Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE860A01027",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1394.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.021754,
+    "1W": -0.027555,
+    "1M": 0.010145,
+    "3M": 0.109254,
+    "6M": 0.251459,
+    "12M": -0.157704
+   },
+   "high_52w": 1780.1,
+   "low_52w": 1030.0,
+   "signals": {
+    "MOM_12_1_VOL": -8.031334,
+    "MOM_6_1_VOL": 11.256532,
+    "LOW_VOL_12M": -0.020689,
+    "BLEND_50_50": 0.430412,
+    "MOM_FAMILY": 0.551546
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 80,
+    "MOM_6_1_VOL": 9,
+    "LOW_VOL_12M": 71,
+    "BLEND_50_50": 62
+   }
+  },
+  {
+   "symbol": "HDFCAMC",
+   "company": "HDFC Asset Management Company Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE127D01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2620.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.019057,
+    "1W": -0.029989,
+    "1M": -0.019204,
+    "3M": 0.07013,
+    "6M": -0.001943,
+    "12M": 0.031009
+   },
+   "high_52w": 2901.5,
+   "low_52w": 2205.6,
+   "signals": {
+    "MOM_12_1_VOL": 2.430663,
+    "MOM_6_1_VOL": 0.957058,
+    "LOW_VOL_12M": -0.021063,
+    "BLEND_50_50": 0.373711,
+    "MOM_FAMILY": 0.494845
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 51,
+    "MOM_6_1_VOL": 49,
+    "LOW_VOL_12M": 74,
+    "BLEND_50_50": 70
+   }
+  },
+  {
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: private banks",
+   "entity_id": "INE040A01034",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 859.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006012,
+    "1W": -0.020171,
+    "1M": 0.016072,
+    "3M": 0.166226,
+    "6M": 0.083964,
+    "12M": -0.12622
+   },
+   "high_52w": 1006.4,
+   "low_52w": 669.2,
+   "signals": {
+    "MOM_12_1_VOL": -9.203209,
+    "MOM_6_1_VOL": 4.674624,
+    "LOW_VOL_12M": -0.015217,
+    "BLEND_50_50": 0.634021,
+    "MOM_FAMILY": 0.42268
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 83,
+    "MOM_6_1_VOL": 31,
+    "LOW_VOL_12M": 17,
+    "BLEND_50_50": 28
+   }
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE795G01014",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 583.15,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.007066,
+    "1W": -0.03452,
+    "1M": -0.030185,
+    "3M": 0.038557,
+    "6M": -0.014533,
+    "12M": -0.226078
+   },
+   "high_52w": 779.9,
+   "low_52w": 508.05,
+   "signals": {
+    "MOM_12_1_VOL": -12.35796,
+    "MOM_6_1_VOL": 0.950104,
+    "LOW_VOL_12M": -0.016345,
+    "BLEND_50_50": 0.438144,
+    "MOM_FAMILY": 0.28866
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 90,
+    "MOM_6_1_VOL": 50,
+    "LOW_VOL_12M": 34,
+    "BLEND_50_50": 60
+   }
+  },
+  {
+   "symbol": "HINDALCO",
+   "company": "Hindalco Industries Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE038A01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 919.55,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.001961,
+    "1W": 0.005907,
+    "1M": 0.033318,
+    "3M": -0.083931,
+    "6M": -0.058417,
+    "12M": 0.083353
+   },
+   "high_52w": 1176.0,
+   "low_52w": 835.95,
+   "signals": {
+    "MOM_12_1_VOL": 2.615299,
+    "MOM_6_1_VOL": -5.827157,
+    "LOW_VOL_12M": -0.018515,
+    "BLEND_50_50": 0.376289,
+    "MOM_FAMILY": 0.35567
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 49,
+    "MOM_6_1_VOL": 78,
+    "LOW_VOL_12M": 55,
+    "BLEND_50_50": 69
+   }
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "company": "Hindustan Unilever Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE030A01027",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2125.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.029237,
+    "1W": -0.019382,
+    "1M": -0.007844,
+    "3M": 0.089744,
+    "6M": -0.015201,
+    "12M": -0.06618
+   },
+   "high_52w": 2479.6,
+   "low_52w": 1758.2,
+   "signals": {
+    "MOM_12_1_VOL": -3.954564,
+    "MOM_6_1_VOL": -0.472563,
+    "LOW_VOL_12M": -0.014868,
+    "BLEND_50_50": 0.57732,
+    "MOM_FAMILY": 0.329897
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 72,
+    "MOM_6_1_VOL": 60,
+    "LOW_VOL_12M": 13,
+    "BLEND_50_50": 34
+   }
+  },
+  {
+   "symbol": "HINDZINC",
+   "company": "Hindustan Zinc Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE267A01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 534.4,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.002721,
+    "1W": -0.006322,
+    "1M": 0.028286,
+    "3M": -0.102528,
+    "6M": -0.013931,
+    "12M": -0.075912
+   },
+   "high_52w": 733.0,
+   "low_52w": 484.0,
+   "signals": {
+    "MOM_12_1_VOL": -4.017802,
+    "MOM_6_1_VOL": -2.089786,
+    "LOW_VOL_12M": -0.025221,
+    "BLEND_50_50": 0.128866,
+    "MOM_FAMILY": 0.278351
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 73,
+    "MOM_6_1_VOL": 69,
+    "LOW_VOL_12M": 93,
+    "BLEND_50_50": 95
+   }
+  },
+  {
+   "symbol": "HYUNDAI",
+   "company": "Hyundai Motor India Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE0V6F01027",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1825.9,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.007339,
+    "1W": -0.039,
+    "1M": -0.135464,
+    "3M": -0.128449,
+    "6M": -0.059881,
+    "12M": -0.201408
+   },
+   "high_52w": 2366.8,
+   "low_52w": 1658.0,
+   "signals": {
+    "MOM_12_1_VOL": -4.243209,
+    "MOM_6_1_VOL": 4.886144,
+    "LOW_VOL_12M": -0.017976,
+    "BLEND_50_50": 0.5,
+    "MOM_FAMILY": 0.474227
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 74,
+    "MOM_6_1_VOL": 30,
+    "LOW_VOL_12M": 48,
+    "BLEND_50_50": 52
+   }
+  },
+  {
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: private banks",
+   "entity_id": "INE090A01021",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1630.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.001287,
+    "1W": -0.017776,
+    "1M": -0.006098,
+    "3M": 0.216418,
+    "6M": 0.186663,
+    "12M": 0.205265
+   },
+   "high_52w": 1685.1,
+   "low_52w": 1187.6,
+   "signals": {
+    "MOM_12_1_VOL": 15.040046,
+    "MOM_6_1_VOL": 13.853121,
+    "LOW_VOL_12M": -0.01414,
+    "BLEND_50_50": 0.935567,
+    "MOM_FAMILY": 0.902062
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 14,
+    "MOM_6_1_VOL": 7,
+    "LOW_VOL_12M": 8,
+    "BLEND_50_50": 2
+   }
+  },
+  {
+   "symbol": "IDEA",
+   "company": "Vodafone Idea Ltd.",
+   "industry": "Telecommunication",
+   "group": "Telecommunication",
+   "entity_id": "INE669E01016",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 10.83,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.002762,
+    "1W": -0.02957,
+    "1M": -0.073567,
+    "3M": -0.254132,
+    "6M": -0.243187,
+    "12M": -0.026954
+   },
+   "high_52w": 15.79,
+   "low_52w": 8.13,
+   "signals": {
+    "MOM_12_1_VOL": 1.974932,
+    "MOM_6_1_VOL": -8.795154,
+    "LOW_VOL_12M": -0.025477,
+    "BLEND_50_50": 0.134021,
+    "MOM_FAMILY": 0.293814
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 53,
+    "MOM_6_1_VOL": 86,
+    "LOW_VOL_12M": 94,
+    "BLEND_50_50": 93
+   }
+  },
+  {
+   "symbol": "INDIGO",
+   "company": "InterGlobe Aviation Ltd.",
+   "industry": "Services",
+   "group": "Services",
+   "entity_id": "INE646L01027",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 5300.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.020785,
+    "1W": -0.071804,
+    "1M": -0.073427,
+    "3M": 0.053992,
+    "6M": 0.017821,
+    "12M": 0.06415
+   },
+   "high_52w": 5822.0,
+   "low_52w": 3895.2,
+   "signals": {
+    "MOM_12_1_VOL": 6.934832,
+    "MOM_6_1_VOL": 5.497976,
+    "LOW_VOL_12M": -0.021411,
+    "BLEND_50_50": 0.489691,
+    "MOM_FAMILY": 0.701031
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 34,
+    "MOM_6_1_VOL": 26,
+    "LOW_VOL_12M": 77,
+    "BLEND_50_50": 54
+   }
+  },
+  {
+   "symbol": "INFY",
+   "company": "Infosys Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE009A01021",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1083.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.020344,
+    "1W": -0.010683,
+    "1M": -0.04115,
+    "3M": 0.061734,
+    "6M": 0.025459,
+    "12M": -0.323658
+   },
+   "high_52w": 1728.0,
+   "low_52w": 980.4,
+   "signals": {
+    "MOM_12_1_VOL": -14.178546,
+    "MOM_6_1_VOL": 3.406625,
+    "LOW_VOL_12M": -0.02078,
+    "BLEND_50_50": 0.268041,
+    "MOM_FAMILY": 0.324742
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 94,
+    "MOM_6_1_VOL": 39,
+    "LOW_VOL_12M": 72,
+    "BLEND_50_50": 86
+   }
+  },
+  {
+   "symbol": "IOC",
+   "company": "Indian Oil Corporation Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE242A01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 146.69,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.003764,
+    "1W": 0.029982,
+    "1M": -0.007443,
+    "3M": 0.061817,
+    "6M": 0.002666,
+    "12M": -0.127676
+   },
+   "high_52w": 188.96,
+   "low_52w": 124.92,
+   "signals": {
+    "MOM_12_1_VOL": -7.047617,
+    "MOM_6_1_VOL": 0.727703,
+    "LOW_VOL_12M": -0.017188,
+    "BLEND_50_50": 0.443299,
+    "MOM_FAMILY": 0.335052
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 78,
+    "MOM_6_1_VOL": 53,
+    "LOW_VOL_12M": 40,
+    "BLEND_50_50": 58
+   }
+  },
+  {
+   "symbol": "IRFC",
+   "company": "Indian Railway Finance Corporation Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE053F01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 77.04,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.003779,
+    "1W": -0.004651,
+    "1M": -0.049476,
+    "3M": -0.048889,
+    "6M": -0.167135,
+    "12M": -0.306446
+   },
+   "high_52w": 137.17,
+   "low_52w": 73.05,
+   "signals": {
+    "MOM_12_1_VOL": -14.022433,
+    "MOM_6_1_VOL": -8.598735,
+    "LOW_VOL_12M": -0.01928,
+    "BLEND_50_50": 0.21134,
+    "MOM_FAMILY": 0.092784
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 93,
+    "MOM_6_1_VOL": 85,
+    "LOW_VOL_12M": 61,
+    "BLEND_50_50": 90
+   }
+  },
+  {
+   "symbol": "ITC",
+   "company": "ITC Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE154A01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 296.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.02435,
+    "1W": -0.025953,
+    "1M": -0.041229,
+    "3M": 0.097538,
+    "6M": 0.021181,
+    "12M": -0.258379
+   },
+   "high_52w": 409.5,
+   "low_52w": 252.8,
+   "signals": {
+    "MOM_12_1_VOL": -14.760987,
+    "MOM_6_1_VOL": 4.488943,
+    "LOW_VOL_12M": -0.015344,
+    "BLEND_50_50": 0.556701,
+    "MOM_FAMILY": 0.340206
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 97,
+    "MOM_6_1_VOL": 33,
+    "LOW_VOL_12M": 19,
+    "BLEND_50_50": 40
+   }
+  },
+  {
+   "symbol": "JINDALSTEL",
+   "company": "Jindal Steel Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE749A01030",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1086.7,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006673,
+    "1W": -0.01567,
+    "1M": -0.016561,
+    "3M": -0.075385,
+    "6M": -0.002753,
+    "12M": 0.085072
+   },
+   "high_52w": 1306.2,
+   "low_52w": 985.4,
+   "signals": {
+    "MOM_12_1_VOL": 5.684651,
+    "MOM_6_1_VOL": 0.888894,
+    "LOW_VOL_12M": -0.01818,
+    "BLEND_50_50": 0.515464,
+    "MOM_FAMILY": 0.525773
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 43,
+    "MOM_6_1_VOL": 51,
+    "LOW_VOL_12M": 50,
+    "BLEND_50_50": 48
+   }
+  },
+  {
+   "symbol": "JIOFIN",
+   "company": "Jio Financial Services Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE758E01017",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 203.1,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006846,
+    "1W": -0.038352,
+    "1M": -0.088625,
+    "3M": -0.125135,
+    "6M": -0.149747,
+    "12M": -0.307181
+   },
+   "high_52w": 306.0,
+   "low_52w": 200.32,
+   "signals": {
+    "MOM_12_1_VOL": -13.147871,
+    "MOM_6_1_VOL": -4.218048,
+    "LOW_VOL_12M": -0.018239,
+    "BLEND_50_50": 0.273196,
+    "MOM_FAMILY": 0.164948
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 91,
+    "MOM_6_1_VOL": 73,
+    "LOW_VOL_12M": 52,
+    "BLEND_50_50": 83
+   }
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "company": "JSW Steel Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE019A01038",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1309.4,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.001683,
+    "1W": -0.002286,
+    "1M": 0.005298,
+    "3M": 0.008938,
+    "6M": 0.063515,
+    "12M": 0.213194
+   },
+   "high_52w": 1370.0,
+   "low_52w": 1082.0,
+   "signals": {
+    "MOM_12_1_VOL": 13.133303,
+    "MOM_6_1_VOL": 3.926499,
+    "LOW_VOL_12M": -0.015746,
+    "BLEND_50_50": 0.775773,
+    "MOM_FAMILY": 0.726804
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 19,
+    "MOM_6_1_VOL": 36,
+    "LOW_VOL_12M": 24,
+    "BLEND_50_50": 11
+   }
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "company": "Kotak Mahindra Bank Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: private banks",
+   "entity_id": "INE237A01028",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 510.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.001175,
+    "1W": -0.017152,
+    "1M": 0.001965,
+    "3M": 0.23412,
+    "6M": 0.256312,
+    "12M": 0.173385
+   },
+   "high_52w": 537.05,
+   "low_52w": 345.5,
+   "signals": {
+    "MOM_12_1_VOL": 11.991359,
+    "MOM_6_1_VOL": 17.860647,
+    "LOW_VOL_12M": -0.014267,
+    "BLEND_50_50": 0.912371,
+    "MOM_FAMILY": 0.871134
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 22,
+    "MOM_6_1_VOL": 5,
+    "LOW_VOL_12M": 10,
+    "BLEND_50_50": 4
+   }
+  },
+  {
+   "symbol": "LT",
+   "company": "Larsen & Toubro Ltd.",
+   "industry": "Construction",
+   "group": "Construction",
+   "entity_id": "INE018A01030",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4220.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.015261,
+    "1W": -0.016317,
+    "1M": 0.015399,
+    "3M": 0.073819,
+    "6M": 0.009159,
+    "12M": 0.038795
+   },
+   "high_52w": 4440.0,
+   "low_52w": 3288.1,
+   "signals": {
+    "MOM_12_1_VOL": 1.390994,
+    "MOM_6_1_VOL": -0.520813,
+    "LOW_VOL_12M": -0.016564,
+    "BLEND_50_50": 0.510309,
+    "MOM_FAMILY": 0.407216
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 56,
+    "MOM_6_1_VOL": 61,
+    "LOW_VOL_12M": 37,
+    "BLEND_50_50": 50
+   }
+  },
+  {
+   "symbol": "LTM",
+   "company": "LTM Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE214T01019",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4108.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.013543,
+    "1W": -0.020739,
+    "1M": -0.037939,
+    "3M": 0.00563,
+    "6M": 0.080001,
+    "12M": -0.342983
+   },
+   "high_52w": 6429.5,
+   "low_52w": 3528.0,
+   "signals": {
+    "MOM_12_1_VOL": -14.43501,
+    "MOM_6_1_VOL": 5.925798,
+    "LOW_VOL_12M": -0.021966,
+    "BLEND_50_50": 0.280928,
+    "MOM_FAMILY": 0.391753
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 96,
+    "MOM_6_1_VOL": 24,
+    "LOW_VOL_12M": 79,
+    "BLEND_50_50": 80
+   }
+  },
+  {
+   "symbol": "M&M",
+   "company": "Mahindra & Mahindra Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE101A01026",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3442.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.017862,
+    "1W": -0.014431,
+    "1M": -0.019234,
+    "3M": 0.134102,
+    "6M": 0.123185,
+    "12M": -0.047276
+   },
+   "high_52w": 3839.9,
+   "low_52w": 2744.3,
+   "signals": {
+    "MOM_12_1_VOL": -1.572452,
+    "MOM_6_1_VOL": 8.814641,
+    "LOW_VOL_12M": -0.018184,
+    "BLEND_50_50": 0.585052,
+    "MOM_FAMILY": 0.623711
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 63,
+    "MOM_6_1_VOL": 12,
+    "LOW_VOL_12M": 51,
+    "BLEND_50_50": 32
+   }
+  },
+  {
+   "symbol": "MARUTI",
+   "company": "Maruti Suzuki India Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE585B01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 13231.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.016283,
+    "1W": -0.020434,
+    "1M": -0.068239,
+    "3M": 0.081848,
+    "6M": -0.001283,
+    "12M": -0.193133
+   },
+   "high_52w": 17370.0,
+   "low_52w": 10985.0,
+   "signals": {
+    "MOM_12_1_VOL": -8.130187,
+    "MOM_6_1_VOL": 4.380184,
+    "LOW_VOL_12M": -0.016487,
+    "BLEND_50_50": 0.528351,
+    "MOM_FAMILY": 0.417526
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 81,
+    "MOM_6_1_VOL": 34,
+    "LOW_VOL_12M": 36,
+    "BLEND_50_50": 44
+   }
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "company": "Max Healthcare Institute Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE027H01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1095.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.012444,
+    "1W": -0.028217,
+    "1M": 0.01756,
+    "3M": 0.033305,
+    "6M": 0.01248,
+    "12M": 0.062167
+   },
+   "high_52w": 1167.9,
+   "low_52w": 797.0,
+   "signals": {
+    "MOM_12_1_VOL": 2.518381,
+    "MOM_6_1_VOL": -0.272361,
+    "LOW_VOL_12M": -0.017407,
+    "BLEND_50_50": 0.525773,
+    "MOM_FAMILY": 0.458763
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 50,
+    "MOM_6_1_VOL": 57,
+    "LOW_VOL_12M": 41,
+    "BLEND_50_50": 46
+   }
+  },
+  {
+   "symbol": "MAZDOCK",
+   "company": "Mazagoan Dock Shipbuilders Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE249Z01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1873.3,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.012025,
+    "1W": 0.00445,
+    "1M": 0.041301,
+    "3M": -0.152928,
+    "6M": -0.248576,
+    "12M": -0.205084
+   },
+   "high_52w": 2810.0,
+   "low_52w": 1687.5,
+   "signals": {
+    "MOM_12_1_VOL": -10.765028,
+    "MOM_6_1_VOL": -15.405876,
+    "LOW_VOL_12M": -0.02198,
+    "BLEND_50_50": 0.092784,
+    "MOM_FAMILY": 0.061856
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 86,
+    "MOM_6_1_VOL": 98,
+    "LOW_VOL_12M": 80,
+    "BLEND_50_50": 97
+   }
+  },
+  {
+   "symbol": "MOTHERSON",
+   "company": "Samvardhana Motherson International Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE775A01035",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 164.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.009662,
+    "1W": -0.029586,
+    "1M": -0.013593,
+    "3M": -0.002433,
+    "6M": 0.13432,
+    "12M": 0.371696
+   },
+   "high_52w": 174.98,
+   "low_52w": 102.82,
+   "signals": {
+    "MOM_12_1_VOL": 16.958339,
+    "MOM_6_1_VOL": 7.147217,
+    "LOW_VOL_12M": -0.023033,
+    "BLEND_50_50": 0.515464,
+    "MOM_FAMILY": 0.85567
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 11,
+    "MOM_6_1_VOL": 19,
+    "LOW_VOL_12M": 85,
+    "BLEND_50_50": 49
+   }
+  },
+  {
+   "symbol": "MUTHOOTFIN",
+   "company": "Muthoot Finance Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE414G01012",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2472.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.009103,
+    "1W": 0.003084,
+    "1M": -0.030436,
+    "3M": -0.134605,
+    "6M": -0.210198,
+    "12M": -0.343688
+   },
+   "high_52w": 4149.5,
+   "low_52w": 2305.0,
+   "signals": {
+    "MOM_12_1_VOL": -13.344637,
+    "MOM_6_1_VOL": -8.804252,
+    "LOW_VOL_12M": -0.024211,
+    "BLEND_50_50": 0.046392,
+    "MOM_FAMILY": 0.087629
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 92,
+    "MOM_6_1_VOL": 87,
+    "LOW_VOL_12M": 92,
+    "BLEND_50_50": 98
+   }
+  },
+  {
+   "symbol": "NESTLEIND",
+   "company": "Nestle India Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE239A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1281.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.009736,
+    "1W": -0.015745,
+    "1M": -0.05668,
+    "3M": -0.076197,
+    "6M": -0.073123,
+    "12M": 0.037988
+   },
+   "high_52w": 1553.0,
+   "low_52w": 1147.4,
+   "signals": {
+    "MOM_12_1_VOL": 6.620373,
+    "MOM_6_1_VOL": -1.048013,
+    "LOW_VOL_12M": -0.015159,
+    "BLEND_50_50": 0.67268,
+    "MOM_FAMILY": 0.494845
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 37,
+    "MOM_6_1_VOL": 63,
+    "LOW_VOL_12M": 16,
+    "BLEND_50_50": 22
+   }
+  },
+  {
+   "symbol": "NTPC",
+   "company": "NTPC Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE733E01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 316.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.010019,
+    "1W": -0.00566,
+    "1M": -0.00566,
+    "3M": -0.030061,
+    "6M": -0.11441,
+    "12M": -0.01572
+   },
+   "high_52w": 414.4,
+   "low_52w": 292.05,
+   "signals": {
+    "MOM_12_1_VOL": -0.763895,
+    "MOM_6_1_VOL": -9.270447,
+    "LOW_VOL_12M": -0.013244,
+    "BLEND_50_50": 0.572165,
+    "MOM_FAMILY": 0.231959
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 62,
+    "MOM_6_1_VOL": 89,
+    "LOW_VOL_12M": 1,
+    "BLEND_50_50": 36
+   }
+  },
+  {
+   "symbol": "ONGC",
+   "company": "Oil & Natural Gas Corporation Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE213A01029",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 216.54,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006196,
+    "1W": 0.004826,
+    "1M": -0.024595,
+    "3M": -0.085943,
+    "6M": -0.09775,
+    "12M": -0.070285
+   },
+   "high_52w": 307.5,
+   "low_52w": 214.18,
+   "signals": {
+    "MOM_12_1_VOL": -3.024947,
+    "MOM_6_1_VOL": -6.418466,
+    "LOW_VOL_12M": -0.015485,
+    "BLEND_50_50": 0.481959,
+    "MOM_FAMILY": 0.257732
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 65,
+    "MOM_6_1_VOL": 81,
+    "LOW_VOL_12M": 22,
+    "BLEND_50_50": 55
+   }
+  },
+  {
+   "symbol": "PFC",
+   "company": "Power Finance Corporation Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE134E01011",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 304.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.000492,
+    "1W": -0.02088,
+    "1M": -0.086878,
+    "3M": -0.119075,
+    "6M": -0.302677,
+    "12M": -0.091911
+   },
+   "high_52w": 486.5,
+   "low_52w": 299.0,
+   "signals": {
+    "MOM_12_1_VOL": -0.296523,
+    "MOM_6_1_VOL": -14.700362,
+    "LOW_VOL_12M": -0.018588,
+    "BLEND_50_50": 0.270619,
+    "MOM_FAMILY": 0.195876
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 61,
+    "MOM_6_1_VOL": 97,
+    "LOW_VOL_12M": 56,
+    "BLEND_50_50": 84
+   }
+  },
+  {
+   "symbol": "PIDILITIND",
+   "company": "Pidilite Industries Ltd.",
+   "industry": "Chemicals",
+   "group": "Chemicals",
+   "entity_id": "INE318A01026",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1581.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.013663,
+    "1W": -0.012307,
+    "1M": -0.022203,
+    "3M": -0.004471,
+    "6M": 0.001267,
+    "12M": 0.089819
+   },
+   "high_52w": 1707.5,
+   "low_52w": 1259.0,
+   "signals": {
+    "MOM_12_1_VOL": 7.435128,
+    "MOM_6_1_VOL": 1.57313,
+    "LOW_VOL_12M": -0.015409,
+    "BLEND_50_50": 0.744845,
+    "MOM_FAMILY": 0.623711
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 31,
+    "MOM_6_1_VOL": 44,
+    "LOW_VOL_12M": 20,
+    "BLEND_50_50": 15
+   }
+  },
+  {
+   "symbol": "PNB",
+   "company": "Punjab National Bank",
+   "industry": "Financial Services",
+   "group": "Financial Services: PSU banks",
+   "entity_id": "INE160A01022",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 142.49,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.000912,
+    "1W": -0.009523,
+    "1M": -0.041182,
+    "3M": 0.20448,
+    "6M": 0.322904,
+    "12M": 0.194084
+   },
+   "high_52w": 156.49,
+   "low_52w": 98.5,
+   "signals": {
+    "MOM_12_1_VOL": 13.350658,
+    "MOM_6_1_VOL": 21.628024,
+    "LOW_VOL_12M": -0.018379,
+    "BLEND_50_50": 0.703608,
+    "MOM_FAMILY": 0.902062
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 18,
+    "MOM_6_1_VOL": 3,
+    "LOW_VOL_12M": 53,
+    "BLEND_50_50": 18
+   }
+  },
+  {
+   "symbol": "POLYCAB",
+   "company": "Polycab India Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE455K01017",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 7085.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.008397,
+    "1W": -0.046626,
+    "1M": -0.039843,
+    "3M": -0.158251,
+    "6M": -0.269022,
+    "12M": 0.000777
+   },
+   "high_52w": 10126.0,
+   "low_52w": 6663.0,
+   "signals": {
+    "MOM_12_1_VOL": 2.114797,
+    "MOM_6_1_VOL": -13.633742,
+    "LOW_VOL_12M": -0.020004,
+    "BLEND_50_50": 0.237113,
+    "MOM_FAMILY": 0.252577
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 52,
+    "MOM_6_1_VOL": 95,
+    "LOW_VOL_12M": 68,
+    "BLEND_50_50": 88
+   }
+  },
+  {
+   "symbol": "POWERGRID",
+   "company": "Power Grid Corporation of India Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE752E01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 267.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.001491,
+    "1W": 0.002808,
+    "1M": 0.003936,
+    "3M": -0.008882,
+    "6M": -0.079409,
+    "12M": 0.025661
+   },
+   "high_52w": 324.95,
+   "low_52w": 242.3,
+   "signals": {
+    "MOM_12_1_VOL": 1.509588,
+    "MOM_6_1_VOL": -6.049378,
+    "LOW_VOL_12M": -0.014335,
+    "BLEND_50_50": 0.57732,
+    "MOM_FAMILY": 0.319588
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 55,
+    "MOM_6_1_VOL": 79,
+    "LOW_VOL_12M": 11,
+    "BLEND_50_50": 35
+   }
+  },
+  {
+   "symbol": "POWERINDIA",
+   "company": "Hitachi Energy India Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE07Y701011",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 30700.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.00454,
+    "1W": -0.041224,
+    "1M": 0.03124,
+    "3M": -0.014446,
+    "6M": -0.095729,
+    "12M": 0.603133
+   },
+   "high_52w": 38785.0,
+   "low_52w": 16111.0,
+   "signals": {
+    "MOM_12_1_VOL": 20.138437,
+    "MOM_6_1_VOL": -4.664672,
+    "LOW_VOL_12M": -0.027538,
+    "BLEND_50_50": 0.322165,
+    "MOM_FAMILY": 0.592784
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 6,
+    "MOM_6_1_VOL": 75,
+    "LOW_VOL_12M": 98,
+    "BLEND_50_50": 77
+   }
+  },
+  {
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Ltd.",
+   "industry": "Oil Gas & Consumable Fuels",
+   "group": "Oil Gas & Consumable Fuels",
+   "entity_id": "INE002A01018",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1228.8,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.00502,
+    "1W": -0.012219,
+    "1M": -0.105612,
+    "3M": -0.015385,
+    "6M": -0.064555,
+    "12M": -0.204351
+   },
+   "high_52w": 1611.8,
+   "low_52w": 1152.2,
+   "signals": {
+    "MOM_12_1_VOL": -7.075552,
+    "MOM_6_1_VOL": 2.920137,
+    "LOW_VOL_12M": -0.015603,
+    "BLEND_50_50": 0.569588,
+    "MOM_FAMILY": 0.391753
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 79,
+    "MOM_6_1_VOL": 41,
+    "LOW_VOL_12M": 23,
+    "BLEND_50_50": 37
+   }
+  },
+  {
+   "symbol": "SBILIFE",
+   "company": "SBI Life Insurance Company Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE123W01016",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1739.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.002523,
+    "1W": -0.040276,
+    "1M": -0.046274,
+    "3M": -0.011648,
+    "6M": -0.015953,
+    "12M": -0.134663
+   },
+   "high_52w": 2132.0,
+   "low_52w": 1607.7,
+   "signals": {
+    "MOM_12_1_VOL": -6.652424,
+    "MOM_6_1_VOL": 2.390148,
+    "LOW_VOL_12M": -0.013931,
+    "BLEND_50_50": 0.664948,
+    "MOM_FAMILY": 0.396907
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 77,
+    "MOM_6_1_VOL": 42,
+    "LOW_VOL_12M": 6,
+    "BLEND_50_50": 24
+   }
+  },
+  {
+   "symbol": "SBIN",
+   "company": "State Bank of India",
+   "industry": "Financial Services",
+   "group": "Financial Services: PSU banks",
+   "entity_id": "INE062A01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1092.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.000183,
+    "1W": 0.008496,
+    "1M": -0.040548,
+    "3M": 0.098481,
+    "6M": 0.05548,
+    "12M": 0.119024
+   },
+   "high_52w": 1234.7,
+   "low_52w": 933.9,
+   "signals": {
+    "MOM_12_1_VOL": 10.299608,
+    "MOM_6_1_VOL": 7.205366,
+    "LOW_VOL_12M": -0.016148,
+    "BLEND_50_50": 0.775773,
+    "MOM_FAMILY": 0.793814
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 24,
+    "MOM_6_1_VOL": 18,
+    "LOW_VOL_12M": 30,
+    "BLEND_50_50": 12
+   }
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "company": "Shriram Finance Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE721A01047",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 872.3,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.002288,
+    "1W": 0.000803,
+    "1M": -0.118844,
+    "3M": -0.13702,
+    "6M": -0.143965,
+    "12M": 0.009373
+   },
+   "high_52w": 1153.7,
+   "low_52w": 810.1,
+   "signals": {
+    "MOM_12_1_VOL": 6.199401,
+    "MOM_6_1_VOL": -1.388753,
+    "LOW_VOL_12M": -0.023472,
+    "BLEND_50_50": 0.278351,
+    "MOM_FAMILY": 0.453608
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 41,
+    "MOM_6_1_VOL": 67,
+    "LOW_VOL_12M": 88,
+    "BLEND_50_50": 82
+   }
+  },
+  {
+   "symbol": "SIEMENS",
+   "company": "Siemens Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE003A01024",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3725.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.013872,
+    "1W": -0.021539,
+    "1M": 0.040183,
+    "3M": -0.041431,
+    "6M": 0.045908,
+    "12M": 0.186268
+   },
+   "high_52w": 4149.4,
+   "low_52w": 2826.0,
+   "signals": {
+    "MOM_12_1_VOL": 6.844694,
+    "MOM_6_1_VOL": 0.309444,
+    "LOW_VOL_12M": -0.020518,
+    "BLEND_50_50": 0.425258,
+    "MOM_FAMILY": 0.536082
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 36,
+    "MOM_6_1_VOL": 56,
+    "LOW_VOL_12M": 70,
+    "BLEND_50_50": 63
+   }
+  },
+  {
+   "symbol": "SOLARINDS",
+   "company": "Solar Industries India Ltd.",
+   "industry": "Chemicals",
+   "group": "Chemicals",
+   "entity_id": "INE343H01029",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 19440.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.00715,
+    "1W": -0.023116,
+    "1M": 0.074746,
+    "3M": -0.014698,
+    "6M": 0.088222,
+    "12M": 0.645366
+   },
+   "high_52w": 22700.0,
+   "low_52w": 11824.0,
+   "signals": {
+    "MOM_12_1_VOL": 22.702203,
+    "MOM_6_1_VOL": 0.520259,
+    "LOW_VOL_12M": -0.023387,
+    "BLEND_50_50": 0.448454,
+    "MOM_FAMILY": 0.716495
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 3,
+    "MOM_6_1_VOL": 54,
+    "LOW_VOL_12M": 86,
+    "BLEND_50_50": 57
+   }
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharmaceutical Industries Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE044A01036",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2130.5,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.01091,
+    "1W": 0.026747,
+    "1M": 0.120726,
+    "3M": 0.142359,
+    "6M": 0.13663,
+    "12M": 0.188298
+   },
+   "high_52w": 2182.2,
+   "low_52w": 1583.7,
+   "signals": {
+    "MOM_12_1_VOL": 4.495279,
+    "MOM_6_1_VOL": 1.114951,
+    "LOW_VOL_12M": -0.013413,
+    "BLEND_50_50": 0.775773,
+    "MOM_FAMILY": 0.536082
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 45,
+    "MOM_6_1_VOL": 47,
+    "LOW_VOL_12M": 2,
+    "BLEND_50_50": 13
+   }
+  },
+  {
+   "symbol": "TATACAP",
+   "company": "Tata Capital Ltd.",
+   "industry": "Financial Services",
+   "group": "Financial Services: other",
+   "entity_id": "INE976I01016",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 337.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.00507,
+    "1W": -0.010134,
+    "1M": -0.041524,
+    "3M": -0.03728,
+    "6M": -0.048157,
+    "12M": 0.03295
+   },
+   "high_52w": 390.2,
+   "low_52w": 296.0,
+   "signals": {
+    "MOM_12_1_VOL": 4.341614,
+    "MOM_6_1_VOL": -0.424309,
+    "LOW_VOL_12M": -0.017897,
+    "BLEND_50_50": 0.505155,
+    "MOM_FAMILY": 0.469072
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 46,
+    "MOM_6_1_VOL": 59,
+    "LOW_VOL_12M": 46,
+    "BLEND_50_50": 51
+   }
+  },
+  {
+   "symbol": "TATACONSUM",
+   "company": "Tata Consumer Products Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE192A01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1140.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.016987,
+    "1W": -0.007833,
+    "1M": -0.038624,
+    "3M": 0.146535,
+    "6M": 0.038157,
+    "12M": -0.033735
+   },
+   "high_52w": 1282.7,
+   "low_52w": 916.0,
+   "signals": {
+    "MOM_12_1_VOL": 0.31316,
+    "MOM_6_1_VOL": 4.938601,
+    "LOW_VOL_12M": -0.01624,
+    "BLEND_50_50": 0.646907,
+    "MOM_FAMILY": 0.561856
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 58,
+    "MOM_6_1_VOL": 29,
+    "LOW_VOL_12M": 31,
+    "BLEND_50_50": 27
+   }
+  },
+  {
+   "symbol": "TATAPOWER",
+   "company": "Tata Power Co. Ltd.",
+   "industry": "Power",
+   "group": "Power",
+   "entity_id": "INE245A01021",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 316.9,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.006272,
+    "1W": -0.030887,
+    "1M": -0.018885,
+    "3M": -0.141192,
+    "6M": -0.193844,
+    "12M": -0.162858
+   },
+   "high_52w": 464.9,
+   "low_52w": 314.6,
+   "signals": {
+    "MOM_12_1_VOL": -10.198243,
+    "MOM_6_1_VOL": -13.800151,
+    "LOW_VOL_12M": -0.014389,
+    "BLEND_50_50": 0.453608,
+    "MOM_FAMILY": 0.082474
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 84,
+    "MOM_6_1_VOL": 96,
+    "LOW_VOL_12M": 12,
+    "BLEND_50_50": 56
+   }
+  },
+  {
+   "symbol": "TATASTEEL",
+   "company": "Tata Steel Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE081A01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 158.41,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.005712,
+    "1W": -0.022824,
+    "1M": -0.005587,
+    "3M": -0.169846,
+    "6M": -0.166965,
+    "12M": -0.070036
+   },
+   "high_52w": 224.4,
+   "low_52w": 156.7,
+   "signals": {
+    "MOM_12_1_VOL": -3.653494,
+    "MOM_6_1_VOL": -10.207298,
+    "LOW_VOL_12M": -0.01774,
+    "BLEND_50_50": 0.32732,
+    "MOM_FAMILY": 0.195876
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 68,
+    "MOM_6_1_VOL": 90,
+    "LOW_VOL_12M": 45,
+    "BLEND_50_50": 75
+   }
+  },
+  {
+   "symbol": "TCS",
+   "company": "Tata Consultancy Services Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE467B01029",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 2474.9,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.01004,
+    "1W": -0.008056,
+    "1M": -0.016843,
+    "3M": 0.184389,
+    "6M": 0.173495,
+    "12M": -0.230872
+   },
+   "high_52w": 3350.0,
+   "low_52w": 1976.8,
+   "signals": {
+    "MOM_12_1_VOL": -10.960963,
+    "MOM_6_1_VOL": 9.596933,
+    "LOW_VOL_12M": -0.019861,
+    "BLEND_50_50": 0.42268,
+    "MOM_FAMILY": 0.505155
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 87,
+    "MOM_6_1_VOL": 11,
+    "LOW_VOL_12M": 66,
+    "BLEND_50_50": 64
+   }
+  },
+  {
+   "symbol": "TECHM",
+   "company": "Tech Mahindra Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE669C01036",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 890.7,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.036143,
+    "1W": -0.0438,
+    "1M": -0.010993,
+    "3M": 0.144123,
+    "6M": 0.218801,
+    "12M": 0.127897
+   },
+   "high_52w": 978.9,
+   "low_52w": 652.05,
+   "signals": {
+    "MOM_12_1_VOL": 7.135776,
+    "MOM_6_1_VOL": 12.21775,
+    "LOW_VOL_12M": -0.01968,
+    "BLEND_50_50": 0.603093,
+    "MOM_FAMILY": 0.804124
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 32,
+    "MOM_6_1_VOL": 8,
+    "LOW_VOL_12M": 65,
+    "BLEND_50_50": 31
+   }
+  },
+  {
+   "symbol": "TITAN",
+   "company": "Titan Company Ltd.",
+   "industry": "Consumer Durables",
+   "group": "Consumer Durables",
+   "entity_id": "INE280A01028",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4776.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.014241,
+    "1W": 0.017339,
+    "1M": 0.019076,
+    "3M": -0.021311,
+    "6M": 0.104584,
+    "12M": 0.22214
+   },
+   "high_52w": 5186.7,
+   "low_52w": 3825.0,
+   "signals": {
+    "MOM_12_1_VOL": 12.577873,
+    "MOM_6_1_VOL": 5.981229,
+    "LOW_VOL_12M": -0.015842,
+    "BLEND_50_50": 0.793814,
+    "MOM_FAMILY": 0.78866
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 20,
+    "MOM_6_1_VOL": 23,
+    "LOW_VOL_12M": 25,
+    "BLEND_50_50": 9
+   }
+  },
+  {
+   "symbol": "TMCV",
+   "company": "Tata Motors Ltd.",
+   "industry": "Capital Goods",
+   "group": "Capital Goods",
+   "entity_id": "INE1TAE01010",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 401.1,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.016068,
+    "1W": -0.044204,
+    "1M": -0.092534,
+    "3M": -0.109063,
+    "6M": -0.025036,
+    "12M": 0.036702
+   },
+   "high_52w": 509.0,
+   "low_52w": 357.05,
+   "signals": {
+    "MOM_12_1_VOL": 5.948761,
+    "MOM_6_1_VOL": 3.717127,
+    "LOW_VOL_12M": -0.02394,
+    "BLEND_50_50": 0.381443,
+    "MOM_FAMILY": 0.603093
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 42,
+    "MOM_6_1_VOL": 37,
+    "LOW_VOL_12M": 89,
+    "BLEND_50_50": 68
+   }
+  },
+  {
+   "symbol": "TMPV",
+   "company": "Tata Motors Passenger Vehicles Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE155A01022",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 249.75,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.012846,
+    "1W": -0.016732,
+    "1M": -0.047119,
+    "3M": -0.168885,
+    "6M": -0.285816,
+    "12M": -0.278909
+   },
+   "high_52w": 408.0,
+   "low_52w": 246.8,
+   "signals": {
+    "MOM_12_1_VOL": -11.554135,
+    "MOM_6_1_VOL": -13.331443,
+    "LOW_VOL_12M": -0.021053,
+    "BLEND_50_50": 0.134021,
+    "MOM_FAMILY": 0.072165
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 88,
+    "MOM_6_1_VOL": 94,
+    "LOW_VOL_12M": 73,
+    "BLEND_50_50": 94
+   }
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "company": "Torrent Pharmaceuticals Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE685A01028",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 5115.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.005348,
+    "1W": -0.011881,
+    "1M": 0.044837,
+    "3M": 0.026078,
+    "6M": 0.135556,
+    "12M": 0.356476
+   },
+   "high_52w": 5319.5,
+   "low_52w": 3695.0,
+   "signals": {
+    "MOM_12_1_VOL": 21.080387,
+    "MOM_6_1_VOL": 5.990445,
+    "LOW_VOL_12M": -0.014149,
+    "BLEND_50_50": 0.917526,
+    "MOM_FAMILY": 0.871134
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 5,
+    "MOM_6_1_VOL": 22,
+    "LOW_VOL_12M": 9,
+    "BLEND_50_50": 3
+   }
+  },
+  {
+   "symbol": "TRENT",
+   "company": "Trent Ltd.",
+   "industry": "Consumer Services",
+   "group": "Consumer Services",
+   "entity_id": "INE849A01020",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 3211.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": 0.002341,
+    "1W": -0.003105,
+    "1M": -0.032715,
+    "3M": 0.157534,
+    "6M": -0.011087,
+    "12M": 0.19067
+   },
+   "high_52w": 3465.0,
+   "low_52w": 2183.67,
+   "signals": {
+    "MOM_12_1_VOL": 10.332179,
+    "MOM_6_1_VOL": 1.051849,
+    "LOW_VOL_12M": -0.022352,
+    "BLEND_50_50": 0.435567,
+    "MOM_FAMILY": 0.64433
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 23,
+    "MOM_6_1_VOL": 48,
+    "LOW_VOL_12M": 83,
+    "BLEND_50_50": 61
+   }
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "company": "TVS Motor Company Ltd.",
+   "industry": "Automobile and Auto Components",
+   "group": "Automobile and Auto Components",
+   "entity_id": "INE494B01023",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 4240.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.009924,
+    "1W": -0.024166,
+    "1M": -0.08026,
+    "3M": 0.025393,
+    "6M": 0.232343,
+    "12M": 0.165187
+   },
+   "high_52w": 4636.1,
+   "low_52w": 3228.0,
+   "signals": {
+    "MOM_12_1_VOL": 14.482315,
+    "MOM_6_1_VOL": 19.63758,
+    "LOW_VOL_12M": -0.018427,
+    "BLEND_50_50": 0.713918,
+    "MOM_FAMILY": 0.912371
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 15,
+    "MOM_6_1_VOL": 4,
+    "LOW_VOL_12M": 54,
+    "BLEND_50_50": 16
+   }
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "company": "UltraTech Cement Ltd.",
+   "industry": "Construction Materials",
+   "group": "Construction Materials",
+   "entity_id": "INE481G01011",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 11797.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.011148,
+    "1W": -0.020996,
+    "1M": -0.078359,
+    "3M": 0.057553,
+    "6M": 0.032108,
+    "12M": 0.02227
+   },
+   "high_52w": 13110.0,
+   "low_52w": 10325.0,
+   "signals": {
+    "MOM_12_1_VOL": 6.868731,
+    "MOM_6_1_VOL": 8.660848,
+    "LOW_VOL_12M": -0.015896,
+    "BLEND_50_50": 0.778351,
+    "MOM_FAMILY": 0.757732
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 35,
+    "MOM_6_1_VOL": 14,
+    "LOW_VOL_12M": 26,
+    "BLEND_50_50": 10
+   }
+  },
+  {
+   "symbol": "UNIONBANK",
+   "company": "Union Bank of India",
+   "industry": "Financial Services",
+   "group": "Financial Services: PSU banks",
+   "entity_id": "INE692A01016",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 196.44,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.001626,
+    "1W": -0.012567,
+    "1M": -0.079906,
+    "3M": 0.091333,
+    "6M": 0.123606,
+    "12M": 0.283586
+   },
+   "high_52w": 219.72,
+   "low_52w": 148.12,
+   "signals": {
+    "MOM_12_1_VOL": 17.711104,
+    "MOM_6_1_VOL": 10.677846,
+    "LOW_VOL_12M": -0.022306,
+    "BLEND_50_50": 0.569588,
+    "MOM_FAMILY": 0.912371
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 9,
+    "MOM_6_1_VOL": 10,
+    "LOW_VOL_12M": 82,
+    "BLEND_50_50": 38
+   }
+  },
+  {
+   "symbol": "VAML",
+   "company": "Vedanta Aluminium Metal Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE1CDF01017",
+   "eligible": false,
+   "reason": "124 of the 253 closes needed",
+   "hold": null,
+   "flags": [],
+   "close": 349.85,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.010745,
+    "1W": -0.041507,
+    "1M": -0.003702,
+    "3M": -0.198143,
+    "6M": null,
+    "12M": null
+   },
+   "high_52w": 537.0,
+   "low_52w": 334.0,
+   "signals": null,
+   "ranks": null
+  },
+  {
+   "symbol": "VBL",
+   "company": "Varun Beverages Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "group": "Fast Moving Consumer Goods",
+   "entity_id": "INE200M01039",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 418.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.012515,
+    "1W": -0.03418,
+    "1M": -0.04324,
+    "3M": -0.041156,
+    "6M": -0.17466,
+    "12M": -0.111819
+   },
+   "high_52w": 555.8,
+   "low_52w": 381.0,
+   "signals": {
+    "MOM_12_1_VOL": -3.753269,
+    "MOM_6_1_VOL": -7.298174,
+    "LOW_VOL_12M": -0.019098,
+    "BLEND_50_50": 0.268041,
+    "MOM_FAMILY": 0.221649
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 70,
+    "MOM_6_1_VOL": 83,
+    "LOW_VOL_12M": 59,
+    "BLEND_50_50": 87
+   }
+  },
+  {
+   "symbol": "VEDL",
+   "company": "Vedanta Ltd.",
+   "industry": "Metals & Mining",
+   "group": "Metals & Mining",
+   "entity_id": "INE205A01025",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 222.0,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.003591,
+    "1W": -0.019261,
+    "1M": -0.046392,
+    "3M": -0.180812,
+    "6M": -0.214298,
+    "12M": 0.041115
+   },
+   "high_52w": 795.0,
+   "low_52w": 221.12,
+   "signals": {
+    "MOM_12_1_VOL": 3.82964,
+    "MOM_6_1_VOL": -9.064133,
+    "LOW_VOL_12M": -0.023962,
+    "BLEND_50_50": 0.164948,
+    "MOM_FAMILY": 0.314433
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 47,
+    "MOM_6_1_VOL": 88,
+    "LOW_VOL_12M": 90,
+    "BLEND_50_50": 91
+   }
+  },
+  {
+   "symbol": "WIPRO",
+   "company": "Wipro Ltd.",
+   "industry": "Information Technology",
+   "group": "Information Technology",
+   "entity_id": "INE075A01022",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 182.13,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.026355,
+    "1W": -0.029675,
+    "1M": -0.036604,
+    "3M": 0.104488,
+    "6M": 0.043845,
+    "12M": -0.302558
+   },
+   "high_52w": 272.5,
+   "low_52w": 156.79,
+   "signals": {
+    "MOM_12_1_VOL": -15.735526,
+    "MOM_6_1_VOL": 5.176283,
+    "LOW_VOL_12M": -0.017544,
+    "BLEND_50_50": 0.440722,
+    "MOM_FAMILY": 0.360825
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 98,
+    "MOM_6_1_VOL": 28,
+    "LOW_VOL_12M": 44,
+    "BLEND_50_50": 59
+   }
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences Ltd.",
+   "industry": "Healthcare",
+   "group": "Healthcare",
+   "entity_id": "INE010B01027",
+   "eligible": true,
+   "reason": "",
+   "hold": null,
+   "flags": [],
+   "close": 1310.2,
+   "close_date": "2026-12-24",
+   "returns": {
+    "1D": -0.015997,
+    "1W": -0.017473,
+    "1M": 0.060032,
+    "3M": 0.119733,
+    "6M": 0.191849,
+    "12M": 0.427078
+   },
+   "high_52w": 1357.1,
+   "low_52w": 835.5,
+   "signals": {
+    "MOM_12_1_VOL": 21.304816,
+    "MOM_6_1_VOL": 7.265654,
+    "LOW_VOL_12M": -0.016253,
+    "BLEND_50_50": 0.819588,
+    "MOM_FAMILY": 0.907216
+   },
+   "ranks": {
+    "MOM_12_1_VOL": 4,
+    "MOM_6_1_VOL": 16,
+    "LOW_VOL_12M": 32,
+    "BLEND_50_50": 7
+   }
+  }
+ ],
+ "health": {
+  "alerts": [],
+  "notices": [
+   "Constituent list of 2026-12-23: BOSCHLTD has ISIN INE323A01026, the bhavcopy of 2026-12-23 has INE323A01034"
+  ],
+  "notice_count": 1,
+  "holds": [
+   {
+    "level": "soft",
+    "since": "2026-12-24",
+    "pending": null,
+    "reason": "-11.3% on 2026-12-24; released after 2 sessions unless a factor appears",
+    "symbol": "BOSCHLTD"
+   }
+  ],
+  "flags": [
+   {
+    "date": "2026-12-23",
+    "text": "factor 0.050000 applied; the adjusted move is still +19.5%",
+    "symbol": "BOSCHLTD"
+   }
+  ],
+  "corporate_actions": [
+   {
+    "symbol": "KOTAKBANK",
+    "ex_date": "2026-01-14",
+    "what": "split/bonus factor 1/5",
+    "source": "NSE 52-week file",
+    "detected_on": "2026-01-14",
+    "status": "applied"
+   },
+   {
+    "symbol": "KOTAKBANK",
+    "ex_date": "2026-01-14",
+    "what": "isin change: INE237A01028 to INE237A01036",
+    "source": "UDiFF bhavcopy",
+    "detected_on": "2026-01-14",
+    "status": "recorded"
+   },
+   {
+    "symbol": "LTM",
+    "ex_date": "2026-02-27",
+    "what": "symbol change: LTIM to LTM",
+    "source": "UDiFF bhavcopy",
+    "detected_on": "2026-02-27",
+    "status": "recorded"
+   },
+   {
+    "symbol": "VEDL",
+    "ex_date": "2026-04-30",
+    "what": "demerger factor 0.374224",
+    "source": "hand-entered (M1)",
+    "detected_on": null,
+    "status": "applied"
+   },
+   {
+    "symbol": "TRENT",
+    "ex_date": "2026-06-04",
+    "what": "split/bonus factor 2/3",
+    "source": "NSE 52-week file",
+    "detected_on": "2026-06-05",
+    "status": "applied"
+   },
+   {
+    "symbol": "TECHM",
+    "ex_date": "2026-11-30",
+    "what": "split/bonus factor 1/2",
+    "source": "NSE 52-week file",
+    "detected_on": "2026-11-30",
+    "status": "applied"
+   },
+   {
+    "symbol": "BOSCHLTD",
+    "ex_date": "2026-12-23",
+    "what": "split/bonus factor 1/20",
+    "source": "NSE 52-week file",
+    "detected_on": "2026-12-23",
+    "status": "applied"
+   },
+   {
+    "symbol": "BOSCHLTD",
+    "ex_date": "2026-12-23",
+    "what": "isin change: INE323A01026 to INE323A01034",
+    "source": "UDiFF bhavcopy",
+    "detected_on": "2026-12-23",
+    "status": "recorded"
+   }
+  ],
+  "cross_check_mismatches": 0,
+  "missing_files": [],
+  "archiver": {
+   "finished_utc": "2026-12-26T14:27:40Z",
+   "exit_code": 0,
+   "alerts": []
+  }
+ },
+ "calendar": {
+  "holidays": [
+   "2026-12-25"
+  ],
+  "special_sessions": []
+ },
+ "method": {
+  "lookback_closes": 253,
+  "skip": 21,
+  "half": 126,
+  "top_n": 10,
+  "entry_months": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "cost_per_side": 0.00175,
+  "soft_hold": [
+   -0.15,
+   -0.08
+  ],
+  "soft_hold_sessions": 2
+ }
+}
