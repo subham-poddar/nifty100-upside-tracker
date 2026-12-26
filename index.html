@@ -1,23 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nifty 100 Upside Tracker · v1 frozen, under rebuild</title>
-  <style>
-    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1e293b; background: #f8fafc; }
-    h1 { font-size: 1.5rem; margin: 0.5rem 0 1rem; }
-    .tag { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 0.15rem 0.55rem; border-radius: 0.4rem; background: #fef3c7; color: #92400e; }
-    a { color: #047857; }
-    footer { margin-top: 2.5rem; font-size: 0.85rem; color: #64748b; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Nifty 100 Top 10 tracker · Unvalidated v2-alpha</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <span class="tag">v1 frozen · under rebuild · official NSE data only</span>
-  <h1>Nifty 100 Upside Tracker</h1>
-  <p>Version 1 of this dashboard is offline. Its stock-level data stopped updating after 17 Dec 2026, and its stock selection was never validated.</p>
-  <p>Version 2 is being rebuilt on official NSE and NSE Indices data only. It will return as a research tracker once its daily data pipeline is in place.</p>
-  <p>For the record, the v1 Top 10 frozen on 16 Dec 2026 is kept in <a href="v1_record.json">v1_record.json</a>. Its entry prices are NSE's closing prices on that day.</p>
-  <footer>Research project only. Not investment advice.</footer>
+  <header>
+    <div class="tags">
+      <span class="tag warn">Unvalidated v2-alpha</span>
+      <span class="tag">Research only · not investment advice</span>
+    </div>
+    <h1>Nifty 100 Top 10 tracker</h1>
+    <p id="status" class="muted">Loading the latest data…</p>
+    <div id="banner" class="banner" role="alert" hidden></div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" id="tab-btn-today" aria-controls="tab-today" data-tab="today">Today</button>
+      <button type="button" role="tab" id="tab-btn-sectors" aria-controls="tab-sectors" data-tab="sectors">Sectors</button>
+      <button type="button" role="tab" id="tab-btn-all" aria-controls="tab-all" data-tab="all">All 100</button>
+      <button type="button" role="tab" id="tab-btn-method" aria-controls="tab-method" data-tab="method">Method and data</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-today" role="tabpanel" aria-labelledby="tab-btn-today"></section>
+    <section id="tab-sectors" role="tabpanel" aria-labelledby="tab-btn-sectors" hidden></section>
+    <section id="tab-all" role="tabpanel" aria-labelledby="tab-btn-all" hidden></section>
+    <section id="tab-method" role="tabpanel" aria-labelledby="tab-btn-method" hidden>
+      <div class="card prose">
+        <h2>What this is</h2>
+        <p>A research tracker. Each quarter it picks the 10 Nifty 100 stocks with the highest model score, then records how much each one has risen or fallen since it was bought.</p>
+        <p>The model is <strong>unvalidated</strong>. The <a href="https://github.com/subham-poddar/nifty100-upside-tracker/blob/main/RESEARCH_CONTRACT.md" rel="noopener">research contract</a> fixes, in advance, the historical test it has to pass (Phase B). Until it passes, treat the list as an experiment, not a recommendation.</p>
+
+        <h2>How the Top 10 is picked</h2>
+        <ul>
+          <li><strong>Eligible stocks:</strong> current Nifty 100 members with a closing price on each of the last 253 trading days, and not on hold (see below).</li>
+          <li><strong>Momentum:</strong> the 12-month return, skipping the most recent month, divided by the stock's daily volatility (MOM_12_1_VOL), and the same over 6 months (MOM_6_1_VOL). The two are averaged as percentile ranks.</li>
+          <li><strong>Low volatility:</strong> the standard deviation of the last 252 daily log returns. Lower is better (LOW_VOL_12M).</li>
+          <li><strong>Score:</strong> half momentum, half low volatility, as percentile ranks among the eligible stocks (BLEND_50_50). The 10 highest scores are the Top 10. A tie is broken alphabetically.</li>
+        </ul>
+
+        <h2>Schedule</h2>
+        <ul>
+          <li>The first Top 10 was ranked at the close of 18 Dec 2026 and bought at the open of 21 Dec 2026.</li>
+          <li>After that, the list is reviewed four times a year, after the close on the last trading day of March, June, September and December. The new list is bought at the next trading day's open, in equal amounts, and stays fixed until the next review (about three months).</li>
+          <li>A stock that stays in the Top 10 at a review keeps its original date, so its change keeps counting from the day it first entered. A stock that joins starts from that day's buying price. A stock that leaves and later returns starts again.</li>
+          <li>Every trading day, each stock's change since it entered is recorded, along with the same figure for the other eligible stocks.</li>
+          <li>Prices are before costs and taxes. Costs would be about 0.175% of the amount traded each way.</li>
+        </ul>
+
+        <h2>How results are judged</h2>
+        <p>For each period between reviews, the Top 10 is compared with the other eligible Nifty 100 stocks over the same dates, each counted from that period's buy and equally weighted. The periods are then chained into one running record. The Nifty100 Equal Weight index is shown alongside for context.</p>
+
+        <h2>Splits, bonuses and holds</h2>
+        <ul>
+          <li>Splits and bonuses are found in NSE's adjusted 52-week high/low file and applied to past prices from the ex-date. Demergers are entered by hand after checking NSE's announcement.</li>
+          <li>A one-day fall of 8% to 15% with no corporate action keeps the stock out for two trading days. A fall worse than 15% keeps it out until a factor explains it or it is checked by hand.</li>
+        </ul>
+
+        <h2>Data</h2>
+        <p>Official files from NSE and NSE Indices only, archived every trading day. Each day's data is added to this page overnight, normally by 09:00 IST the next morning. No third-party data is used. The v1 picks are kept for the record in <a href="v1_record.json">v1_record.json</a>.</p>
+      </div>
+      <div id="health"></div>
+    </section>
+  </main>
+
+  <dialog id="stock-dialog" aria-labelledby="stock-title">
+    <div class="dialog-head">
+      <div id="stock-head"></div>
+      <button type="button" id="stock-close" class="close" aria-label="Close">×</button>
+    </div>
+    <div id="stock-body"></div>
+  </dialog>
+
+  <noscript><p class="banner">This page needs JavaScript to show the data. The data itself is in <a href="data/latest.json">data/latest.json</a>.</p></noscript>
+  <footer>Research project only. Not investment advice. Data: NSE and NSE Indices.</footer>
 </body>
 </html>
