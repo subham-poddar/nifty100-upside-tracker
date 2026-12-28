@@ -3,7 +3,7 @@
  "model_version": "v2-alpha",
  "label": "Unvalidated v2-alpha",
  "candidate": "BLEND_50_50",
- "generated_at_utc": "2026-12-28T23:21:46Z",
+ "generated_at_utc": "2026-12-28T23:58:08Z",
  "latest_session": "2026-12-28",
  "expected_session": "2026-12-24",
  "behind": false,
@@ -4689,7 +4689,7 @@
   "cross_check_mismatches": 0,
   "missing_files": [],
   "archiver": {
-   "finished_utc": "2026-12-28T23:21:46Z",
+   "finished_utc": "2026-12-28T23:58:08Z",
    "exit_code": 0,
    "alerts": []
   }
